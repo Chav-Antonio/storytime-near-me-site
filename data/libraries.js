@@ -493,7 +493,7 @@ STORYTIME.libraries = [
     "phone": "858-538-8158",
     "web": "https://www.sandiego.gov/public-library/locations/scripps-miramar-ranch-library",
     "fb": null,
-    "note": "Closed for renovation — reopening Winter 2026. No storytimes here right now.",
+    "note": null,
     "closeDate": null,
     "system": "city",
     "events": "https://sandiego.events.mylibrary.digital/?locations=1102"

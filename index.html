@@ -686,7 +686,6 @@ const STRINGS = {
     "error.body":"This page reads its schedule from the <code>{dir}/</code> folder. Make sure <code>{dir}/manifest.js</code>, <code>libraries.js</code>, and each <code>yyyy-mm.js</code> it lists are present next to this file.",
     "empty.title":"No events match yet",
     "empty.body":"Try widening the radius, selecting more age groups, or turning on more languages, days, or times.",
-    "empty.reno":"Heads up: Scripps Miramar Ranch (right in 92131) is closed for renovation until Winter 2026.",
     "footer.body":"Schedules are compiled from public library pages and reflect typical recurring children's programs — <b>always confirm the day &amp; time via each event link before you go</b>, since libraries adjust and cancel sessions. {links}",
     "footer.linkCity":"SD Public Library","footer.linkCounty":"SD County Library",
     "footer.copyright":"© 2026 Zavech, LLC. All rights reserved.",
@@ -760,7 +759,6 @@ const STRINGS = {
     "error.body":"Esta página lee su horario de la carpeta <code>{dir}/</code>. Asegúrate de que <code>{dir}/manifest.js</code>, <code>libraries.js</code> y cada <code>yyyy-mm.js</code> que enumera estén junto a este archivo.",
     "empty.title":"Aún no hay eventos que coincidan",
     "empty.body":"Intenta ampliar el radio, seleccionar más grupos de edad o activar más idiomas, días u horarios.",
-    "empty.reno":"Aviso: Scripps Miramar Ranch (en 92131) está cerrada por renovación hasta el invierno de 2026.",
     "footer.body":"Los horarios se recopilan de páginas públicas de bibliotecas y reflejan los programas infantiles habituales — <b>confirma siempre el día y la hora en el enlace de cada evento antes de ir</b>, ya que las bibliotecas ajustan y cancelan sesiones. {links}",
     "footer.linkCity":"Biblioteca Pública de SD","footer.linkCounty":"Biblioteca del Condado de SD",
     "footer.copyright":"© 2026 Zavech, LLC. Todos los derechos reservados.",
@@ -1364,8 +1362,7 @@ function errorState(err){
 function emptyState(){
   return `<div class="empty">
     <h2>${esc(t("empty.title"))}</h2>
-    <p>${esc(t("empty.body"))}<br>
-    ${esc(t("empty.reno"))}</p>
+    <p>${esc(t("empty.body"))}</p>
   </div>`;
 }
 
