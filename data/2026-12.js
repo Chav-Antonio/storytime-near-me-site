@@ -6,6 +6,22 @@ STORYTIME.months["2026-12"] = {
   "month": "2026-12",
   "events": [
     {
+      "lib": "delmarco",
+      "name": "December Scavenger Hunt",
+      "date": "2026-12-01",
+      "time": "10:00",
+      "dur": 30,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "Kids",
+      "lang": [
+        "en"
+      ],
+      "eventId": "6b0b662612cb5700450930ba",
+      "note": "Can you find all 9 of these holiday symbols in the library? Do the scavenger hunt and win a prize!"
+    },
+    {
       "lib": "lindavis",
       "name": "Live Interactive Video Preschool/Kindergarten Storytime with Mr. Luan",
       "date": "2026-12-01",
@@ -2847,24 +2863,6 @@ STORYTIME.months["2026-12"] = {
       "note": "Enjoy some sign language fun for babies, toddlers, and preschoolers with Ms. Jennifer from Signs at Play! Come learn some simple signs and songs at this fun wee"
     },
     {
-      "lib": "skylineh",
-      "name": "Ballerina Storytime",
-      "date": "2026-12-05",
-      "time": "12:00",
-      "dur": 60,
-      "ages": [
-        "baby",
-        "toddler",
-        "preschool"
-      ],
-      "ageText": "",
-      "lang": [
-        "en"
-      ],
-      "eventId": "442050",
-      "note": "Ballerina Storytime"
-    },
-    {
       "lib": "oakpark",
       "name": "Baby Sign Language Storytime",
       "date": "2026-12-05",
@@ -2963,6 +2961,24 @@ STORYTIME.months["2026-12"] = {
       ],
       "eventId": "6af6400ee5605400508c6ee5",
       "note": "Decorate a premade gingerbread house. *Sign-up Required One sign-up per family Only open to families with children ages 17 & younger Please only sign up for one"
+    },
+    {
+      "lib": "solanabe",
+      "name": "Winter Wonderland iSPY",
+      "date": "2026-12-07",
+      "time": "10:00",
+      "dur": 30,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "ages 10 and under",
+      "lang": [
+        "en"
+      ],
+      "eventId": "6b1733aad1d542002ccc2d11",
+      "note": "Can you find all the characters hidden on our Winter Wonderland iSPY wall? Earn one prize per day while supplies last. Recommended for kids ages 10 and under."
     },
     {
       "lib": "elcajonc",
@@ -3721,625 +3737,6 @@ STORYTIME.months["2026-12"] = {
       "note": "Put on your favorite PJs and join Ms. Carrie in the Community Room Tuesday evenings for a pajama storytime."
     },
     {
-      "lib": "carmelva",
-      "name": "Family Storytime",
-      "date": "2026-12-09",
-      "time": "10:00",
-      "dur": 30,
-      "ages": [
-        "preschool"
-      ],
-      "ageText": "ages 3-5",
-      "lang": [
-        "en"
-      ],
-      "eventId": "316320",
-      "note": "Join us for an exciting morning of stories and songs! This storytime is geared toward ages 3-5, but the whole family is welcome to join in the fun! Programs are"
-    },
-    {
-      "lib": "cm",
-      "name": "Book and a Ballerina Storytime",
-      "date": "2026-12-09",
-      "time": "10:00",
-      "dur": 60,
-      "ages": [
-        "preschool"
-      ],
-      "ageText": "grades Pre-K through 5th",
-      "lang": [
-        "en"
-      ],
-      "eventId": "317596",
-      "note": "Join City Ballet of San Diego for \"A Book and a Ballerina!\" Enjoy listening to a read-aloud story, hearing from a professional ballerina, and learning some basi"
-    },
-    {
-      "lib": "colleger",
-      "name": "Stay & Play Storytime",
-      "date": "2026-12-09",
-      "time": "10:00",
-      "dur": 120,
-      "ages": [
-        "baby",
-        "toddler",
-        "preschool"
-      ],
-      "ageText": "0-5 years",
-      "lang": [
-        "en"
-      ],
-      "eventId": "381402",
-      "note": "Welcome families to Stay and Play! This program is focused towards children 0-5 years old and their caregivers. Every week we will offer snacks and refreshments"
-    },
-    {
-      "lib": "missionh",
-      "name": "Preschool Storytime",
-      "date": "2026-12-09",
-      "time": "10:00",
-      "dur": 45,
-      "ages": [
-        "toddler",
-        "preschool"
-      ],
-      "ageText": "for ages 2-5",
-      "lang": [
-        "en"
-      ],
-      "eventId": "317092",
-      "note": "Dance, sing, laugh, and enjoy engaging stories with Carrie The Librarian! This program is recommended for ages 2-5 but all ages are welcome at this fun weekly p"
-    },
-    {
-      "lib": "nu",
-      "name": "Storytime Stomp",
-      "date": "2026-12-09",
-      "time": "10:00",
-      "dur": 30,
-      "ages": [
-        "baby",
-        "toddler",
-        "preschool"
-      ],
-      "ageText": "…ractive program is designed for children of all ages to explore the joy of movement, music, and…",
-      "lang": [
-        "en"
-      ],
-      "eventId": "341081",
-      "note": "This lively and interactive program is designed for children of all ages to explore the joy of movement, music, and creative expression. Join the fun and enjoy "
-    },
-    {
-      "lib": "pointlom",
-      "name": "Sing & Sign Toddler Storytime",
-      "date": "2026-12-09",
-      "time": "10:00",
-      "dur": 30,
-      "ages": [
-        "baby",
-        "toddler",
-        "preschool"
-      ],
-      "ageText": "0-5 Years",
-      "lang": [
-        "en"
-      ],
-      "eventId": "320127",
-      "note": "Learn signs to use with your child! Signing fun with songs, stories, and finger plays as well as tips for using sign language as a preverbal communication tool "
-    },
-    {
-      "lib": "tierrasa",
-      "name": "Baby & Toddler Storytime",
-      "date": "2026-12-09",
-      "time": "10:00",
-      "dur": 60,
-      "ages": [
-        "baby",
-        "toddler"
-      ],
-      "ageText": "ages 0-3",
-      "lang": [
-        "en"
-      ],
-      "eventId": "436484",
-      "note": "Join us for stories, songs, dancing, finger games and more! Little ones ages 0-3 are able to make noise, play, and meet new friends. Toys will be provided for a"
-    },
-    {
-      "lib": "4s",
-      "name": "Preschool Storytime!",
-      "date": "2026-12-09",
-      "time": "10:30",
-      "dur": 60,
-      "ages": [
-        "preschool"
-      ],
-      "ageText": "Preschool Storytime!",
-      "lang": [
-        "en"
-      ],
-      "eventId": "6a907e9c2dac6e0037222597",
-      "note": "Come and join us for Storytime, make friends and enjoy books and songs, here at the 4S Ranch Library. Wednesdays @ 10:30 a.m. in the community room."
-    },
-    {
-      "lib": "bonitasu",
-      "name": "Baby Bounce",
-      "date": "2026-12-09",
-      "time": "10:30",
-      "dur": 60,
-      "ages": [
-        "baby",
-        "toddler"
-      ],
-      "ageText": "for ages 0-2",
-      "lang": [
-        "en"
-      ],
-      "eventId": "6a56ae97fa641fe01af3769f",
-      "note": "Join us for baby rhymes, songs, and playtime. Best for ages 0-2."
-    },
-    {
-      "lib": "cardiffb",
-      "name": "ChIMES: An Early Childhood Music Program",
-      "date": "2026-12-09",
-      "time": "10:30",
-      "dur": 60,
-      "ages": [
-        "baby",
-        "toddler",
-        "preschool"
-      ],
-      "ageText": "for ages 0-5",
-      "lang": [
-        "en"
-      ],
-      "eventId": "6a1f4f378ea300e2631a95e9",
-      "note": "Join us once a month for an engaging, interactive music program with the San Diego Youth Symphony! ChIMES is a music program for ages 0-5 that supports the cruc"
-    },
-    {
-      "lib": "central",
-      "name": "Stay and Play Storytime at Central Library",
-      "date": "2026-12-09",
-      "time": "10:30",
-      "dur": 90,
-      "ages": [
-        "baby",
-        "toddler",
-        "preschool"
-      ],
-      "ageText": "Ages 0-5",
-      "lang": [
-        "en"
-      ],
-      "eventId": "336912",
-      "note": "(Ages 0-5, with caregiver participation) Stay and Play at the library with us! Come and enjoy our early literacy rich environment of learning through play! 10:3"
-    },
-    {
-      "lib": "delmarco",
-      "name": "Toddler Storytime",
-      "date": "2026-12-09",
-      "time": "10:30",
-      "dur": 30,
-      "ages": [
-        "baby",
-        "toddler",
-        "preschool"
-      ],
-      "ageText": "ages 0-5",
-      "lang": [
-        "en"
-      ],
-      "eventId": "691f644a64ad59251cbbf153",
-      "note": "Come sing, dance, and hear some good stories with us on Wednesdays! This storytime is geared toward children ages 0-5."
-    },
-    {
-      "lib": "fletcher",
-      "name": "Family Storytime",
-      "date": "2026-12-09",
-      "time": "10:30",
-      "dur": 30,
-      "ages": [
-        "baby",
-        "toddler",
-        "preschool"
-      ],
-      "ageText": "ages 0-5",
-      "lang": [
-        "en"
-      ],
-      "eventId": "69152b429be7c6685c27d698",
-      "note": "Please join us for family storytime, songs, making new friends & lots of fun! Children and their families are welcome to join in the fun! Geared towards ages 0-"
-    },
-    {
-      "lib": "imperial",
-      "name": "Bilingual Storytime | Cuentos Bilingües",
-      "date": "2026-12-09",
-      "time": "10:30",
-      "dur": 60,
-      "ages": [
-        "toddler"
-      ],
-      "ageText": "for ages 1-3",
-      "lang": [
-        "en",
-        "es"
-      ],
-      "eventId": "6aebadc6901b02002cc78dc4",
-      "note": "Enjoy songs, rhymes, and stories in English and Spanish, followed by play time! Geared for ages 1-3, but all ages welcome. The first 4 Wednesdays of the month. "
-    },
-    {
-      "lib": "julianco",
-      "name": "Preschool Storytime",
-      "date": "2026-12-09",
-      "time": "10:30",
-      "dur": 30,
-      "ages": [
-        "preschool"
-      ],
-      "ageText": "Preschool Storytime",
-      "lang": [
-        "en"
-      ],
-      "eventId": "685f2eccd234473d0022fb23",
-      "note": "Join us for stories, songs, and fun with friends! The first Wednesday of each month will be bilingual preschool storytime."
-    },
-    {
-      "lib": "kensingt",
-      "name": "Story Time at the Park",
-      "date": "2026-12-09",
-      "time": "10:30",
-      "dur": 60,
-      "ages": [
-        "baby",
-        "toddler",
-        "preschool"
-      ],
-      "ageText": "",
-      "lang": [
-        "en"
-      ],
-      "eventId": "428485",
-      "note": "Grab a blanket and enjoy Story Time out in the park! Our story time events are filled with fun songs to sing and dance to; stories that are vivid and cater to E"
-    },
-    {
-      "lib": "lemongro",
-      "name": "Family Storytime",
-      "date": "2026-12-09",
-      "time": "10:30",
-      "dur": 45,
-      "ages": [
-        "baby",
-        "toddler",
-        "preschool"
-      ],
-      "ageText": "Family Storytime",
-      "lang": [
-        "en"
-      ],
-      "eventId": "6a89d900db86e4004d86c1e4",
-      "note": "Join us for stories, songs, crafts, and fun! Babies, toddlers, and preschoolers are all welcome."
-    },
-    {
-      "lib": "missionv",
-      "name": "Dance Pants",
-      "date": "2026-12-09",
-      "time": "10:30",
-      "dur": 45,
-      "ages": [
-        "baby",
-        "toddler",
-        "preschool"
-      ],
-      "ageText": "Recommended for babies, toddlers, and preschoolers, this simple da…",
-      "lang": [
-        "en"
-      ],
-      "eventId": "318915",
-      "note": "Recommended for babies, toddlers, and preschoolers, this simple dance program will feature songs such as \"The Wheels on the Bus,\" \"Baby Shark,\" and more. Famili"
-    },
-    {
-      "lib": "otaymesa",
-      "name": "Bilingual Storytime / Hora de Cuento Bilingüe",
-      "date": "2026-12-09",
-      "time": "10:30",
-      "dur": 30,
-      "ages": [
-        "baby",
-        "toddler",
-        "preschool"
-      ],
-      "ageText": "",
-      "lang": [
-        "en",
-        "es"
-      ],
-      "eventId": "318227",
-      "note": "Families are invited to enjoy engaging stories and fun songs with our Youth Services Librarian, Ms. Jackie, and her jarana. Estamos cordialmente invitando a tod"
-    },
-    {
-      "lib": "ramonaco",
-      "name": "Family Storytime",
-      "date": "2026-12-09",
-      "time": "10:30",
-      "dur": 30,
-      "ages": [
-        "baby",
-        "toddler",
-        "preschool"
-      ],
-      "ageText": "Family Storytime",
-      "lang": [
-        "en"
-      ],
-      "eventId": "6a7b6caed033f1003e0aa508",
-      "note": "Join us for a fun morning of storytime and songs. All families are welcome!"
-    },
-    {
-      "lib": "ranchos2",
-      "name": "Baby Storytime and Playdate",
-      "date": "2026-12-09",
-      "time": "10:30",
-      "dur": 45,
-      "ages": [
-        "baby"
-      ],
-      "ageText": "Baby Storytime and Playdate",
-      "lang": [
-        "en"
-      ],
-      "eventId": "6a8338ff3f18f80030bbb50a",
-      "note": "Introduce your baby to language and fun with bouncing rhymes, songs, and simple stories. This 30-minute storytime is followed by a friendly baby play date for s"
-    },
-    {
-      "lib": "ranchosa",
-      "name": "Storytime",
-      "date": "2026-12-09",
-      "time": "10:30",
-      "dur": 30,
-      "ages": [
-        "baby",
-        "toddler",
-        "preschool"
-      ],
-      "ageText": "",
-      "lang": [
-        "en"
-      ],
-      "eventId": "69d817674dacf581ff87b6bb",
-      "note": "Enjoy stories, songs, and movement activities. Some storytimes will be followed by an in-person or to-go craft."
-    },
-    {
-      "lib": "skylineh",
-      "name": "Bilingual Storytime Play & Stay - ¡Cuéntame un cuento!",
-      "date": "2026-12-09",
-      "time": "10:30",
-      "dur": 60,
-      "ages": [
-        "baby",
-        "toddler",
-        "preschool"
-      ],
-      "ageText": "Ages 0-5",
-      "lang": [
-        "en",
-        "es"
-      ],
-      "eventId": "442052",
-      "note": "¡Bienvenidos a todos! ¡Todos a jugar! Come and join us for a bilingual storytime featuring songs, fingerplays, stories, and play time! Ven, te esperamos para un"
-    },
-    {
-      "lib": "descanso",
-      "name": "Toddler & Preschool Storytime",
-      "date": "2026-12-09",
-      "time": "11:00",
-      "dur": 45,
-      "ages": [
-        "toddler",
-        "preschool"
-      ],
-      "ageText": "Toddler & Preschool Storytime",
-      "lang": [
-        "en"
-      ],
-      "eventId": "6ab6abd894b74515467b7db7",
-      "note": "Toddlers and preschoolers learn new words through stories, songs, and playtime every week."
-    },
-    {
-      "lib": "cityheig",
-      "name": "Early Childhood Music",
-      "date": "2026-12-09",
-      "time": "11:30",
-      "dur": 105,
-      "ages": [
-        "preschool"
-      ],
-      "ageText": "Ages 3-4",
-      "lang": [
-        "en"
-      ],
-      "eventId": "345770",
-      "note": "Introduce your child to musical learning through free classes from Villa Musica. Register online with Villa Musica: Early Childhood Music Registration . Classes"
-    },
-    {
-      "lib": "lajollar",
-      "name": "Songs and Stories with Ms Amy",
-      "date": "2026-12-09",
-      "time": "12:00",
-      "dur": 60,
-      "ages": [
-        "baby",
-        "toddler",
-        "preschool"
-      ],
-      "ageText": "ages 5 and under",
-      "lang": [
-        "en"
-      ],
-      "eventId": "391880",
-      "note": "Read along and sing for this fun interactive storytime. We will read picture books, move our bodies, act out stories, and sing fun songs and silly rhymes to bui"
-    },
-    {
-      "lib": "sanmarco",
-      "name": "Baby Storytime",
-      "date": "2026-12-09",
-      "time": "13:00",
-      "dur": 30,
-      "ages": [
-        "baby"
-      ],
-      "ageText": "Baby Storytime",
-      "lang": [
-        "en"
-      ],
-      "eventId": "6acaa601e8cf1c005cb12446",
-      "note": "Caregivers and their little ones are invited to join our vibrant Baby Storytime featuring: songs, stories, and playtime! WEEKLY WEDNESDAYS starting at 1:00PM."
-    },
-    {
-      "lib": "encinita",
-      "name": "Doggie Tales",
-      "date": "2026-12-09",
-      "time": "15:00",
-      "dur": 60,
-      "ages": [
-        "baby",
-        "toddler",
-        "preschool"
-      ],
-      "ageText": "…ting patiently to hear stories! Children of all ages are welcomed to come practice their reading…",
-      "lang": [
-        "en"
-      ],
-      "eventId": "69582b26e3e3999b5c0572b0",
-      "note": "Friendly, Love on a Leash, therapy dogs are waiting patiently to hear stories! Children of all ages are welcomed to come practice their reading skills and make "
-    },
-    {
-      "lib": "missionh",
-      "name": "LEGO Power Hour",
-      "date": "2026-12-09",
-      "time": "15:30",
-      "dur": 60,
-      "ages": [
-        "preschool"
-      ],
-      "ageText": "AI: open Lego build",
-      "lang": [
-        "en"
-      ],
-      "eventId": "317490",
-      "note": "Join us every Wednesday for LEGO Power Hour! Build your own creations to display in our library."
-    },
-    {
-      "lib": "pointlom",
-      "name": "LEGO Builders Club",
-      "date": "2026-12-09",
-      "time": "15:30",
-      "dur": 60,
-      "ages": [
-        "preschool"
-      ],
-      "ageText": "ages 4+",
-      "lang": [
-        "en"
-      ],
-      "eventId": "316679",
-      "note": "Calling all LEGO Builders! Put your engineering and problem-solving skills to the test by taking part in unique LEGO building challenges or let your imagination"
-    },
-    {
-      "lib": "pw",
-      "name": "STEAM Kids",
-      "date": "2026-12-09",
-      "time": "15:30",
-      "dur": 60,
-      "ages": [
-        "preschool"
-      ],
-      "ageText": "Kids",
-      "lang": [
-        "en"
-      ],
-      "eventId": "6ae3c3bbde685359098c8203",
-      "note": "Kids, enjoy a fun STEAM themed activity every week"
-    },
-    {
-      "lib": "carmelva",
-      "name": "Arts and Crafts",
-      "date": "2026-12-09",
-      "time": "16:00",
-      "dur": 60,
-      "ages": [
-        "preschool"
-      ],
-      "ageText": "AI: children arts & crafts",
-      "lang": [
-        "en"
-      ],
-      "eventId": "321587",
-      "note": "Come to the library for Arts and Crafts! Teen volunteers will help you make delightful creations on the 2nd and 4th Wednesdays of the month. Suggested for child"
-    },
-    {
-      "lib": "lajollar",
-      "name": "Lego Builders Club",
-      "date": "2026-12-09",
-      "time": "16:00",
-      "dur": 60,
-      "ages": [
-        "baby",
-        "toddler",
-        "preschool"
-      ],
-      "ageText": "Children of all ages learn, play, & create with Legos! Duplos av…",
-      "lang": [
-        "en"
-      ],
-      "eventId": "323910",
-      "note": "Children of all ages learn, play, & create with Legos! Duplos available for younger kids. Creations to be displayed in the library every week."
-    },
-    {
-      "lib": "mountain",
-      "name": "Kids Craft",
-      "date": "2026-12-09",
-      "time": "16:00",
-      "dur": 60,
-      "ages": [
-        "preschool"
-      ],
-      "ageText": "AI: weekly kids craft",
-      "lang": [
-        "en"
-      ],
-      "eventId": "327012",
-      "note": "Join us every Wednesday for a fun craft project. Everything will be provided free of charge."
-    },
-    {
-      "lib": "sanysidr",
-      "name": "LEGO Creators Club",
-      "date": "2026-12-09",
-      "time": "16:00",
-      "dur": 90,
-      "ages": [
-        "preschool"
-      ],
-      "ageText": "4 - 14 years",
-      "lang": [
-        "en"
-      ],
-      "eventId": "312356",
-      "note": "CREATE - SHARE - PLAY! All \"master builders\" are welcome to take on a LEGO challenge each session, or build something unique, working together or solo. For chil"
-    },
-    {
-      "lib": "universi",
-      "name": "Children's Pajama Signing Storytime",
-      "date": "2026-12-09",
-      "time": "16:30",
-      "dur": 30,
-      "ages": [
-        "baby",
-        "toddler",
-        "preschool"
-      ],
-      "ageText": "",
-      "lang": [
-        "en"
-      ],
-      "eventId": "358606",
-      "note": "Join us for a late afternoon pajama storytime with an engaging seasonal theme for young children including books, music, and bubbles with the addition of Americ"
-    },
-    {
       "lib": "cardiffb",
       "name": "Toddler Time",
       "date": "2026-12-10",
@@ -4452,6 +3849,23 @@ STORYTIME.months["2026-12"] = {
       ],
       "eventId": "348128",
       "note": "Come enjoy Story Time filled with stories, music, and a fun craft! Designed especially for toddlers and preschoolers. No registration needed—just drop in and jo"
+    },
+    {
+      "lib": "otaymesa",
+      "name": "Holiday Musical Puppet Adventure",
+      "date": "2026-12-10",
+      "time": "10:00",
+      "dur": 60,
+      "ages": [
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "AI: puppet musical show for children",
+      "lang": [
+        "en"
+      ],
+      "eventId": "463921",
+      "note": "Holiday Hijinks - Presented by Noteworthy Puppets The Halloween and Christmas Holidays mashup when Santa takes a spur of the moment vacation and winds up on a z"
     },
     {
       "lib": "sm",
@@ -4583,7 +3997,7 @@ STORYTIME.months["2026-12"] = {
         "toddler",
         "preschool"
       ],
-      "ageText": "…ories, socializing. Lots of fun for kids of all ages and their caregivers!",
+      "ageText": "…s, and socializing. Lots of fun for kids of all ages and their caregivers!",
       "lang": [
         "en"
       ],
@@ -4608,7 +4022,7 @@ STORYTIME.months["2026-12"] = {
     },
     {
       "lib": "kensingt",
-      "name": "Story Time at the Park",
+      "name": "Pajama Story Time in the Park",
       "date": "2026-12-10",
       "time": "10:30",
       "dur": 60,
@@ -4729,22 +4143,6 @@ STORYTIME.months["2026-12"] = {
       "note": "Recommended for ages 2-5, this storytime program includes books, songs, games, and early literacy fun! A to-go craft will be provided at the end."
     },
     {
-      "lib": "pacifich",
-      "name": "Preschool Storytime",
-      "date": "2026-12-10",
-      "time": "10:30",
-      "dur": 30,
-      "ages": [
-        "preschool"
-      ],
-      "ageText": "Preschool Storytime",
-      "lang": [
-        "en"
-      ],
-      "eventId": "315187",
-      "note": "Preschool storytime is for babies, toddlers, and all preschoolers! Everyone is welcome to join us for a fun and educational storytime featuring songs, rhymes, a"
-    },
-    {
       "lib": "pinevall",
       "name": "Preschool Storytime",
       "date": "2026-12-10",
@@ -4759,6 +4157,24 @@ STORYTIME.months["2026-12"] = {
       ],
       "eventId": "694c6bae1e64afd01e50b8e0",
       "note": "Come join us for a joyful preschool storytime filled with stories, songs, and fun movement activities followed by a fun craft."
+    },
+    {
+      "lib": "pinevall",
+      "name": "Nutrition Storytime San Ysidro Health",
+      "date": "2026-12-10",
+      "time": "10:30",
+      "dur": 60,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "",
+      "lang": [
+        "en"
+      ],
+      "eventId": "6b19a626574fc429af345783",
+      "note": "Nutrition Storytime San Ysidro Health"
     },
     {
       "lib": "pointlom",
@@ -4791,40 +4207,6 @@ STORYTIME.months["2026-12"] = {
       ],
       "eventId": "695822fe6f926136000de8d5",
       "note": "Enjoy storytime for your toddler every Thursday!"
-    },
-    {
-      "lib": "ranchos2",
-      "name": "Toddler Storytime",
-      "date": "2026-12-10",
-      "time": "10:30",
-      "dur": 45,
-      "ages": [
-        "toddler"
-      ],
-      "ageText": "18 months to 3 years",
-      "lang": [
-        "en"
-      ],
-      "eventId": "6a8338bba821f90037ee6ac3",
-      "note": "Get ready for toddler storytime with songs, movement, and engaging picture books, followed by hands-on learning and crafting. For ages 18 months to 3 years."
-    },
-    {
-      "lib": "ranchos2",
-      "name": "Santa Storytime",
-      "date": "2026-12-10",
-      "time": "10:30",
-      "dur": 60,
-      "ages": [
-        "baby",
-        "toddler",
-        "preschool"
-      ],
-      "ageText": "",
-      "lang": [
-        "en"
-      ],
-      "eventId": "6afb8877e5605400508cda61",
-      "note": "Join us for a jolly Santa-themed Storytime! We’ll enjoy cheerful stories, lively songs, and a fun holiday craft. A special guest will read a festive tale and st"
     },
     {
       "lib": "ranchosa",
@@ -4922,7 +4304,7 @@ STORYTIME.months["2026-12"] = {
       "lang": [
         "en"
       ],
-      "eventId": "694f2b47d875af6300d1b8af",
+      "eventId": "6b02159f22b92c0041ab879d",
       "note": "Join us on Thursdays where your child can explore independent learning stations and participate in activities that promote socialization, motor skills, and more"
     },
     {
@@ -5027,22 +4409,6 @@ STORYTIME.months["2026-12"] = {
       ],
       "eventId": "312447",
       "note": "Learn to use simple ASL signs to open a window into a baby and child's mind, lowering frustration, and enhancing bonding, speech, and literacy with music, stori"
-    },
-    {
-      "lib": "ranchos2",
-      "name": "Color, Cut & Create: Kids' Art Buffet",
-      "date": "2026-12-10",
-      "time": "14:30",
-      "dur": 60,
-      "ages": [
-        "preschool"
-      ],
-      "ageText": "Kids",
-      "lang": [
-        "en"
-      ],
-      "eventId": "6a5577eb4523092f002fd5b9",
-      "note": "Kids are welcome to drop in and get creative at our weekly 'buffet-style' craft session! We'll provide all the supplies, just bring your imagination."
     },
     {
       "lib": "carmelva",
@@ -5298,23 +4664,6 @@ STORYTIME.months["2026-12"] = {
       "note": "Calling all caregivers & babies! Come and join us for books, songs, fingerplays & fun! This is a twenty minute Storytime with 20 or so minutes of play time to f"
     },
     {
-      "lib": "cardiffb",
-      "name": "Preschool Storytime",
-      "date": "2026-12-11",
-      "time": "10:30",
-      "dur": 30,
-      "ages": [
-        "toddler",
-        "preschool"
-      ],
-      "ageText": "for ages 2-4",
-      "lang": [
-        "en"
-      ],
-      "eventId": "6ad14c4f9dbc2b002c8ee670",
-      "note": "Join us for stories, songs and dancing! Best for ages 2-4; no sign-up required."
-    },
-    {
       "lib": "delmarco",
       "name": "Family Play Time",
       "date": "2026-12-11",
@@ -5448,7 +4797,7 @@ STORYTIME.months["2026-12"] = {
     },
     {
       "lib": "valleyce",
-      "name": "Preschool Story Time",
+      "name": "Preschool Storytime & Craft",
       "date": "2026-12-11",
       "time": "10:30",
       "dur": 60,
@@ -5459,7 +4808,7 @@ STORYTIME.months["2026-12"] = {
       "lang": [
         "en"
       ],
-      "eventId": "6680837fe3e1ee3000462f77",
+      "eventId": "6b0220eae4f7a1002c09936f",
       "note": "Join us on Fridays for stories, songs, and crafts. Geared for children aged 3-5 years."
     },
     {
@@ -5580,20 +4929,21 @@ STORYTIME.months["2026-12"] = {
       "note": "Join us to make a fun craft & DIY for children"
     },
     {
-      "lib": "descanso",
-      "name": "Make & Take Craft",
-      "date": "2026-12-12",
-      "time": "08:00",
+      "lib": "4s",
+      "name": "Chinese Connection Club",
+      "date": "2026-12-11",
+      "time": "16:00",
       "dur": 60,
       "ages": [
         "preschool"
       ],
       "ageText": "Kids",
       "lang": [
-        "en"
+        "en",
+        "zh"
       ],
-      "eventId": "698285bd707481383708c543",
-      "note": "Come in with the kids and enjoy a self guided craft that's available all day long. Each week features a different theme. We look forward to seeing you here."
+      "eventId": "6b074a7d3cb5e2009c1c9158",
+      "note": "Experience Chinese Culture & Make a Craft!"
     },
     {
       "lib": "alliedga",
@@ -5610,6 +4960,22 @@ STORYTIME.months["2026-12"] = {
       ],
       "eventId": "411850",
       "note": "Visit the Allied Gardens/Benjamin Library on Saturday & create a terrific craft. All supplies provided!"
+    },
+    {
+      "lib": "descanso",
+      "name": "Make & Take Craft",
+      "date": "2026-12-12",
+      "time": "10:00",
+      "dur": 420,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "Kids",
+      "lang": [
+        "en"
+      ],
+      "eventId": "698285bd707481383708c543",
+      "note": "Come in with the kids and enjoy a self guided craft that's available all day long. Each week features a different theme. We look forward to seeing you here."
     },
     {
       "lib": "missionh",
@@ -5887,6 +5253,42 @@ STORYTIME.months["2026-12"] = {
     },
     {
       "lib": "skylineh",
+      "name": "Singing Classes with Infinity Lab",
+      "date": "2026-12-12",
+      "time": "11:00",
+      "dur": 60,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "",
+      "lang": [
+        "en"
+      ],
+      "eventId": "466956",
+      "note": "The singing class can help children and teens bring out their full singing potential and develop confidence for any musical setting. Students will learn proper "
+    },
+    {
+      "lib": "skylineh",
+      "name": "Ballerina Storytime",
+      "date": "2026-12-12",
+      "time": "12:00",
+      "dur": 60,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "",
+      "lang": [
+        "en"
+      ],
+      "eventId": "442050",
+      "note": "Ballerina Storytime"
+    },
+    {
+      "lib": "skylineh",
       "name": "PAWS to Read",
       "date": "2026-12-12",
       "time": "12:00",
@@ -5900,22 +5302,6 @@ STORYTIME.months["2026-12"] = {
       ],
       "eventId": "359646",
       "note": "Children ages 3+ can read aloud to trained and certified therapy dogs. “Paws to Read” is designed to help children improve their reading skills and confidence i"
-    },
-    {
-      "lib": "oakpark",
-      "name": "Baby Sign Language Storytime",
-      "date": "2026-12-12",
-      "time": "12:30",
-      "dur": 60,
-      "ages": [
-        "baby"
-      ],
-      "ageText": "Baby Sign Language Storytime",
-      "lang": [
-        "en"
-      ],
-      "eventId": "364589",
-      "note": "Sign language fun for babies, toddlers, and preschoolers! No sign up needed."
     },
     {
       "lib": "northcla",
@@ -5934,26 +5320,8 @@ STORYTIME.months["2026-12"] = {
       "note": "LEGO Free Play: Imagine and build with LEGO! Keep your engineering and problem-solving skills sharp using the library's LEGO bricks. We provide the pieces. The "
     },
     {
-      "lib": "crestcou",
-      "name": "Saturday Storytime and Craft",
-      "date": "2026-12-12",
-      "time": "14:00",
-      "dur": 60,
-      "ages": [
-        "baby",
-        "toddler",
-        "preschool"
-      ],
-      "ageText": "…r the other, or both! This event is open to all ages!",
-      "lang": [
-        "en"
-      ],
-      "eventId": "6a3dbad4296ea565de2ecf09",
-      "note": "Visit Crest on select Saturdays to listen to a story and then do a craft! Patrons can do one or the other, or both! This event is open to all ages!"
-    },
-    {
       "lib": "lindavis",
-      "name": "Challenge Island: Emperor Penguin Pop STEAM Workshop",
+      "name": "Challenge Island: Emperor Penguin Pop Makerspace STEAM Workshop",
       "date": "2026-12-12",
       "time": "14:00",
       "dur": 120,
@@ -6192,38 +5560,6 @@ STORYTIME.months["2026-12"] = {
       "note": "Bring your imagination and we’ll supply the LEGOs!"
     },
     {
-      "lib": "ranchos2",
-      "name": "Lego Lab",
-      "date": "2026-12-14",
-      "time": "14:30",
-      "dur": 60,
-      "ages": [
-        "preschool"
-      ],
-      "ageText": "Kids",
-      "lang": [
-        "en"
-      ],
-      "eventId": "6a5576480e562e280099af44",
-      "note": "Build with LEGO bricks! Take the weekly \"Challenge\" and display your design in our LEGO gallery. This activity encourages creativity, critical thinking and coll"
-    },
-    {
-      "lib": "ranchos2",
-      "name": "Read with Liberty",
-      "date": "2026-12-14",
-      "time": "14:30",
-      "dur": 60,
-      "ages": [
-        "preschool"
-      ],
-      "ageText": "Kids",
-      "lang": [
-        "en"
-      ],
-      "eventId": "6afb9fc66d7b4d002c678e78",
-      "note": "Young readers are invited to practice their reading skills by reading to Liberty, a friendly therapy dog! This relaxed, judgment-free experience helps build con"
-    },
-    {
       "lib": "imperial",
       "name": "Craft Challenge",
       "date": "2026-12-14",
@@ -6357,38 +5693,6 @@ STORYTIME.months["2026-12"] = {
       "note": "My Live Interactive Video Preschool/Kindergarten Storytimes, good for kids ages 4 to 6, are fun, kinetic, and humorous experiences! I make it a point not just t"
     },
     {
-      "lib": "ranchos2",
-      "name": "Preschool Storytime",
-      "date": "2026-12-15",
-      "time": "10:30",
-      "dur": 45,
-      "ages": [
-        "preschool"
-      ],
-      "ageText": "3-6 years",
-      "lang": [
-        "en"
-      ],
-      "eventId": "6a5574f30e562e280099af06",
-      "note": "Preschool Storytime is geared for children aged 3-6 years. Join us for stories, songs and a craft."
-    },
-    {
-      "lib": "ranchos2",
-      "name": "Mrs. Claus Storytime",
-      "date": "2026-12-15",
-      "time": "10:30",
-      "dur": 45,
-      "ages": [
-        "preschool"
-      ],
-      "ageText": "ages 3–6",
-      "lang": [
-        "en"
-      ],
-      "eventId": "6afb93e4e5605400508cdc06",
-      "note": "Come join us for a special Preschool Storytime designed for children ages 3–6. You'll have the chance to meet Mrs. Claus and enjoy stories, songs, and a festive"
-    },
-    {
       "lib": "balboa",
       "name": "Storytime",
       "date": "2026-12-15",
@@ -6397,7 +5701,7 @@ STORYTIME.months["2026-12"] = {
       "ages": [
         "toddler"
       ],
-      "ageText": "…fts, giveaways & more! Afterwards, stay for Toddler Happy Hour. For children and their caregive…",
+      "ageText": "…- while supplies last! Afterwards, stay for Toddler Happy Hour. For children and their caregive…",
       "lang": [
         "en"
       ],
@@ -6541,22 +5845,6 @@ STORYTIME.months["2026-12"] = {
       "note": "Free play with LEGO bricks and Duplos. Use your creativity and our collection to build something unique. All ages welcome."
     },
     {
-      "lib": "ranchos2",
-      "name": "STEAM Explorers",
-      "date": "2026-12-15",
-      "time": "14:30",
-      "dur": 60,
-      "ages": [
-        "preschool"
-      ],
-      "ageText": "Kids",
-      "lang": [
-        "en"
-      ],
-      "eventId": "6a55771df4e5db3d00c18ed6",
-      "note": "Each week, STEAM Explorers dive into a new and exciting challenge that blends science, technology, engineering, art, and math. These hands-on activities encoura"
-    },
-    {
       "lib": "potreroc",
       "name": "Children's Craft Hour",
       "date": "2026-12-15",
@@ -6574,6 +5862,22 @@ STORYTIME.months["2026-12"] = {
       "note": "Stop by the library and create a fun craft you can take home afterwards. This program is free, while supplies last!"
     },
     {
+      "lib": "solanabe",
+      "name": "Reading Buddy",
+      "date": "2026-12-15",
+      "time": "15:00",
+      "dur": 60,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "Kids",
+      "lang": [
+        "en"
+      ],
+      "eventId": "6b0f2f01a2cc91003a518f30",
+      "note": "Children will read aloud with a buddy for a session about 15 minutes. Parent/guardian must stay with their child during the reading session. Sign up for a readi"
+    },
+    {
       "lib": "balboa",
       "name": "Lego Club",
       "date": "2026-12-15",
@@ -6588,22 +5892,6 @@ STORYTIME.months["2026-12"] = {
       ],
       "eventId": "314050",
       "note": "Come all lego-philes and create your own architectural masterpiece, engineering feat, or artistic expression. For ages 3 and up."
-    },
-    {
-      "lib": "nu",
-      "name": "Lego Builders Club",
-      "date": "2026-12-15",
-      "time": "15:30",
-      "dur": 60,
-      "ages": [
-        "preschool"
-      ],
-      "ageText": "AI: open Lego builders club",
-      "lang": [
-        "en"
-      ],
-      "eventId": "322047",
-      "note": "Come build your creations while making new friends! All Legos will be supplied by the North University Community Branch Library."
     },
     {
       "lib": "colleger",
@@ -6990,14 +6278,14 @@ STORYTIME.months["2026-12"] = {
     },
     {
       "lib": "4s",
-      "name": "Preschool Storytime!",
+      "name": "Preschool Storytime! (with The Grinch)",
       "date": "2026-12-16",
       "time": "10:30",
       "dur": 60,
       "ages": [
         "preschool"
       ],
-      "ageText": "Preschool Storytime!",
+      "ageText": "Preschool Storytime! (with The Grinch)",
       "lang": [
         "en"
       ],
@@ -7053,6 +6341,24 @@ STORYTIME.months["2026-12"] = {
       ],
       "eventId": "696030e66f926136000f230d",
       "note": "A lap-sit storytime introducing board books, songs, and fingerplays. Storytime will be followed by a playtime including shakers, sensory balls, and blocks. This"
+    },
+    {
+      "lib": "central",
+      "name": "Stay and Play Storytime at Central Library",
+      "date": "2026-12-16",
+      "time": "10:30",
+      "dur": 60,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "Ages 0-5",
+      "lang": [
+        "en"
+      ],
+      "eventId": "468484",
+      "note": "(Ages 0-5, with caregiver participation) Stay and Play at the library with us! Come and enjoy our early literacy rich environment of learning through play! 10:3"
     },
     {
       "lib": "delmarco",
@@ -7197,22 +6503,6 @@ STORYTIME.months["2026-12"] = {
       "note": "Join us for a fun morning of storytime and songs. All families are welcome!"
     },
     {
-      "lib": "ranchos2",
-      "name": "Baby Storytime and Playdate",
-      "date": "2026-12-16",
-      "time": "10:30",
-      "dur": 45,
-      "ages": [
-        "baby"
-      ],
-      "ageText": "Baby Storytime and Playdate",
-      "lang": [
-        "en"
-      ],
-      "eventId": "6a8338ff3f18f80030bbb50b",
-      "note": "Introduce your baby to language and fun with bouncing rhymes, songs, and simple stories. This 30-minute storytime is followed by a friendly baby play date for s"
-    },
-    {
       "lib": "ranchosa",
       "name": "Free Play",
       "date": "2026-12-16",
@@ -7229,6 +6519,22 @@ STORYTIME.months["2026-12"] = {
       ],
       "eventId": "69d819ea4dacf581ff87b804",
       "note": "Come and enjoy a variety of activity stations."
+    },
+    {
+      "lib": "skylineh",
+      "name": "Tiny Tots University/Universidad de Pequeños Presents",
+      "date": "2026-12-16",
+      "time": "10:30",
+      "dur": 60,
+      "ages": [
+        "toddler"
+      ],
+      "ageText": "Tiny Tots University/Universidad de Pequeños Presents",
+      "lang": [
+        "en"
+      ],
+      "eventId": "467011",
+      "note": "This is a storytime that supports cognitive, social and language development. Focusing on incorporating sensory playtime. Sensory-friendly. Let's learn together"
     },
     {
       "lib": "descanso",
@@ -7249,7 +6555,7 @@ STORYTIME.months["2026-12"] = {
     },
     {
       "lib": "mm",
-      "name": "Bumblebee Toddler and Preschool Story Time",
+      "name": "Bumblebee Toddler and Preschool Story Time: Winter Storytime",
       "date": "2026-12-16",
       "time": "11:00",
       "dur": 30,
@@ -7257,7 +6563,7 @@ STORYTIME.months["2026-12"] = {
         "toddler",
         "preschool"
       ],
-      "ageText": "Bumblebee Toddler and Preschool Story Time",
+      "ageText": "Bumblebee Toddler and Preschool Story Time: Winter Storytime",
       "lang": [
         "en"
       ],
@@ -7298,6 +6604,24 @@ STORYTIME.months["2026-12"] = {
       ],
       "eventId": "391881",
       "note": "Read along and sing for this fun interactive storytime. We will read picture books, move our bodies, act out stories, and sing fun songs and silly rhymes to bui"
+    },
+    {
+      "lib": "clairemo",
+      "name": "Baby/Toddler Stay and Play Only at 10:30",
+      "date": "2026-12-16",
+      "time": "13:00",
+      "dur": 60,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "Baby/Toddler Stay and Play Only at 10:30",
+      "lang": [
+        "en"
+      ],
+      "eventId": "464005",
+      "note": "Come to the library and have your children play with educational toys. Ms. Joyce is on vacation"
     },
     {
       "lib": "sanmarco",
@@ -7715,7 +7039,7 @@ STORYTIME.months["2026-12"] = {
         "toddler",
         "preschool"
       ],
-      "ageText": "…ories, socializing. Lots of fun for kids of all ages and their caregivers!",
+      "ageText": "…s, and socializing. Lots of fun for kids of all ages and their caregivers!",
       "lang": [
         "en"
       ],
@@ -7756,7 +7080,7 @@ STORYTIME.months["2026-12"] = {
     },
     {
       "lib": "kensingt",
-      "name": "Story Time at the Park",
+      "name": "Pajama Story Time in the Park",
       "date": "2026-12-17",
       "time": "10:30",
       "dur": 60,
@@ -7858,6 +7182,24 @@ STORYTIME.months["2026-12"] = {
       "note": "Come join us for a joyful preschool storytime filled with stories, songs, and fun movement activities followed by a fun craft."
     },
     {
+      "lib": "pinevall",
+      "name": "Grinch Storytime",
+      "date": "2026-12-17",
+      "time": "10:30",
+      "dur": 60,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "Gather with family and friends at the Pine Valley Library for…",
+      "lang": [
+        "en"
+      ],
+      "eventId": "6b19a8df574fc429af345911",
+      "note": "Gather with family and friends at the Pine Valley Library for a festive celebration filled with heartwarming stories, cheerful songs, and holiday fun inspired b"
+    },
+    {
       "lib": "pointlom",
       "name": "Microphe Doctor : Music Concert",
       "date": "2026-12-17",
@@ -7890,22 +7232,6 @@ STORYTIME.months["2026-12"] = {
       ],
       "eventId": "695822fe6f926136000de8d6",
       "note": "Enjoy storytime for your toddler every Thursday!"
-    },
-    {
-      "lib": "ranchos2",
-      "name": "Toddler Storytime",
-      "date": "2026-12-17",
-      "time": "10:30",
-      "dur": 45,
-      "ages": [
-        "toddler"
-      ],
-      "ageText": "18 months to 3 years",
-      "lang": [
-        "en"
-      ],
-      "eventId": "6a8338bba821f90037ee6ac4",
-      "note": "Get ready for toddler storytime with songs, movement, and engaging picture books, followed by hands-on learning and crafting. For ages 18 months to 3 years."
     },
     {
       "lib": "ranchosa",
@@ -8003,7 +7329,7 @@ STORYTIME.months["2026-12"] = {
       "lang": [
         "en"
       ],
-      "eventId": "694f2b47d875af6300d1b8b0",
+      "eventId": "6b02159f22b92c0041ab879e",
       "note": "Join us on Thursdays where your child can explore independent learning stations and participate in activities that promote socialization, motor skills, and more"
     },
     {
@@ -8141,22 +7467,6 @@ STORYTIME.months["2026-12"] = {
       "note": "A local kindergarten class visits the Crest branch once a month to listen to stories, do a light physical activity, and a craft. Sometimes guest readers will vi"
     },
     {
-      "lib": "ranchos2",
-      "name": "Color, Cut & Create: Kids' Art Buffet",
-      "date": "2026-12-17",
-      "time": "14:30",
-      "dur": 60,
-      "ages": [
-        "preschool"
-      ],
-      "ageText": "Kids",
-      "lang": [
-        "en"
-      ],
-      "eventId": "6a5577eb4523092f002fd5ba",
-      "note": "Kids are welcome to drop in and get creative at our weekly 'buffet-style' craft session! We'll provide all the supplies, just bring your imagination."
-    },
-    {
       "lib": "cardiffb",
       "name": "Doggie Tales",
       "date": "2026-12-17",
@@ -8187,6 +7497,24 @@ STORYTIME.months["2026-12"] = {
       ],
       "eventId": "6a7b6e42f68ff70029b6fd0f",
       "note": "Come join LEGO Club every 1st and 3rd Thursday!"
+    },
+    {
+      "lib": "clairemo",
+      "name": "Thursday Adventures for Kids: Play Board Games",
+      "date": "2026-12-17",
+      "time": "16:00",
+      "dur": 60,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "Bring friends and/or family and play board games at the library!",
+      "lang": [
+        "en"
+      ],
+      "eventId": "464042",
+      "note": "Bring friends and/or family and play board games at the library!"
     },
     {
       "lib": "colleger",
@@ -8541,8 +7869,26 @@ STORYTIME.months["2026-12"] = {
       "note": "Toddler Storytime"
     },
     {
+      "lib": "valencia",
+      "name": "Kwanzaa Storytime",
+      "date": "2026-12-18",
+      "time": "10:30",
+      "dur": 30,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "",
+      "lang": [
+        "en"
+      ],
+      "eventId": "475454",
+      "note": "Join us for a very special storytime!"
+    },
+    {
       "lib": "valleyce",
-      "name": "Preschool Story Time",
+      "name": "Preschool Storytime & Craft",
       "date": "2026-12-18",
       "time": "10:30",
       "dur": 60,
@@ -8553,7 +7899,7 @@ STORYTIME.months["2026-12"] = {
       "lang": [
         "en"
       ],
-      "eventId": "6680837fe3e1ee3000462f78",
+      "eventId": "6b0220eae4f7a1002c099370",
       "note": "Join us on Fridays for stories, songs, and crafts. Geared for children aged 3-5 years."
     },
     {
@@ -8608,24 +7954,6 @@ STORYTIME.months["2026-12"] = {
       ],
       "eventId": "322616",
       "note": "Join Ms Jennifer from Signs at Play! for weekly sign language learning and fun!Establish non-verbal communication skills with your little one by learning basic "
-    },
-    {
-      "lib": "ranchos2",
-      "name": "Fun Movie Friday",
-      "date": "2026-12-18",
-      "time": "14:30",
-      "dur": 90,
-      "ages": [
-        "baby",
-        "toddler",
-        "preschool"
-      ],
-      "ageText": "…oin us in the Children's Area for a fun and family-friendly movie adventure!",
-      "lang": [
-        "en"
-      ],
-      "eventId": "6a55787ce9de6536001b82a4",
-      "note": "Join us in the Children's Area for a fun and family-friendly movie adventure!"
     },
     {
       "lib": "campomor",
@@ -8711,22 +8039,6 @@ STORYTIME.months["2026-12"] = {
       "note": "Visit the Borrego Springs Library and enjoy a free movie after hours! Snacks and crafts included! Parents and children welcome!"
     },
     {
-      "lib": "descanso",
-      "name": "Make & Take Craft",
-      "date": "2026-12-19",
-      "time": "08:00",
-      "dur": 60,
-      "ages": [
-        "preschool"
-      ],
-      "ageText": "Kids",
-      "lang": [
-        "en"
-      ],
-      "eventId": "698285bd707481383708c544",
-      "note": "Come in with the kids and enjoy a self guided craft that's available all day long. Each week features a different theme. We look forward to seeing you here."
-    },
-    {
       "lib": "alliedga",
       "name": "Saturday Drop-In Craft Time",
       "date": "2026-12-19",
@@ -8741,6 +8053,22 @@ STORYTIME.months["2026-12"] = {
       ],
       "eventId": "411851",
       "note": "Visit the Allied Gardens/Benjamin Library on Saturday & create a terrific craft. All supplies provided!"
+    },
+    {
+      "lib": "descanso",
+      "name": "Make & Take Craft",
+      "date": "2026-12-19",
+      "time": "10:00",
+      "dur": 420,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "Kids",
+      "lang": [
+        "en"
+      ],
+      "eventId": "698285bd707481383708c544",
+      "note": "Come in with the kids and enjoy a self guided craft that's available all day long. Each week features a different theme. We look forward to seeing you here."
     },
     {
       "lib": "lindavis",
@@ -8777,6 +8105,24 @@ STORYTIME.months["2026-12"] = {
       "note": "Bring the littles and come for a fun dance party and maybe a storytime! We will dance to fun songs, use egg shakers, and dance with bubbles!"
     },
     {
+      "lib": "mm",
+      "name": "Mandarin Chinese Story Time In Children's Area",
+      "date": "2026-12-19",
+      "time": "10:00",
+      "dur": 60,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "…he Community Room in the Mira Mesa Library. All ages are welcome! Th story time will be on the 3…",
+      "lang": [
+        "zh"
+      ],
+      "eventId": "468303",
+      "note": "Join us for Mandarin Chinese stories and songs with Ms. Canndy at the Community Room in the Mira Mesa Library. All ages are welcome! Th story time will be on th"
+    },
+    {
       "lib": "paradise",
       "name": "Storytime & Craft",
       "date": "2026-12-19",
@@ -8810,7 +8156,7 @@ STORYTIME.months["2026-12"] = {
     },
     {
       "lib": "casadeor",
-      "name": "Storytime: Cozy edition",
+      "name": "Storytime and a craft!",
       "date": "2026-12-19",
       "time": "10:30",
       "dur": 45,
@@ -8930,16 +8276,19 @@ STORYTIME.months["2026-12"] = {
     },
     {
       "lib": "pw",
-      "name": "Dance Party Storytime",
+      "name": "German Bilingual Dance Party Storytime",
       "date": "2026-12-19",
       "time": "10:30",
       "dur": 30,
       "ages": [
-        "toddler"
+        "baby",
+        "toddler",
+        "preschool"
       ],
       "ageText": "…gs! All children are welcome. Geared toward toddlers 18m - 3.",
       "lang": [
-        "en"
+        "en",
+        "de"
       ],
       "eventId": "695825884a9fd98b7f7542a4",
       "note": "Dance along with fun storytime songs! All children are welcome. Geared toward toddlers 18m - 3."
@@ -9097,6 +8446,22 @@ STORYTIME.months["2026-12"] = {
       "note": "Get creative at Crafternoon! Join us for a fun, relaxed afternoon of arts and crafts for all ages. Drop in to explore a variety of hands-on projects, experiment"
     },
     {
+      "lib": "nu",
+      "name": "Winter Craft Wonderland",
+      "date": "2026-12-19",
+      "time": "15:00",
+      "dur": 60,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "AI: winter story & craft",
+      "lang": [
+        "en"
+      ],
+      "eventId": "423984",
+      "note": "Embrace the season's spirit and enjoy winter story & craft."
+    },
+    {
       "lib": "julianco",
       "name": "Baby Storytime",
       "date": "2026-12-21",
@@ -9247,6 +8612,91 @@ STORYTIME.months["2026-12"] = {
       "note": "North Park Library's lovely volunteer Ms. Jill is back for Crafts for Kids! Every month is a new surprise! Come by to see what craft she'll bring this month!"
     },
     {
+      "lib": "lindavis",
+      "name": "Live Interactive Video Preschool/Kindergarten Storytime with Mr. Luan",
+      "date": "2026-12-22",
+      "time": "10:30",
+      "dur": 45,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "ages 4 to 6",
+      "lang": [
+        "en"
+      ],
+      "eventId": "324174",
+      "note": "My Live Interactive Video Preschool/Kindergarten Storytimes, good for kids ages 4 to 6, are fun, kinetic, and humorous experiences! I make it a point not just t"
+    },
+    {
+      "lib": "mountain",
+      "name": "Music and Motion",
+      "date": "2026-12-22",
+      "time": "11:30",
+      "dur": 45,
+      "ages": [
+        "baby",
+        "toddler"
+      ],
+      "ageText": "…tion! This program is designed to introduce babies and toddlers to music, dance and instrument…",
+      "lang": [
+        "en"
+      ],
+      "eventId": "326995",
+      "note": "Come join us every Tuesday at 11:30am for Music and Motion! This program is designed to introduce babies and toddlers to music, dance and instruments. We will l"
+    },
+    {
+      "lib": "lajollar",
+      "name": "Storytime with Ms Teri",
+      "date": "2026-12-22",
+      "time": "12:00",
+      "dur": 30,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "",
+      "lang": [
+        "en"
+      ],
+      "eventId": "324133",
+      "note": "Come one, come all to this story time designed for little ones and their caregivers. Enjoy songs, rhymes, and books with captivating illustrations."
+    },
+    {
+      "lib": "nu",
+      "name": "Toddler Storytime",
+      "date": "2026-12-22",
+      "time": "12:00",
+      "dur": 30,
+      "ages": [
+        "toddler"
+      ],
+      "ageText": "Toddler Storytime",
+      "lang": [
+        "en"
+      ],
+      "eventId": "341035",
+      "note": "Join in as we read, sing, dance, and play at Toddler Storytime! Come and build essential early literacy skills and foster a love of reading."
+    },
+    {
+      "lib": "nu",
+      "name": "Stay and Play",
+      "date": "2026-12-22",
+      "time": "12:30",
+      "dur": 30,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "Stay and Play",
+      "lang": [
+        "en"
+      ],
+      "eventId": "341015",
+      "note": "Stay and Play is a relaxed playtime designed for babies, toddlers, and their caregivers. Little ones can explore toys, practice new skills, and interact with ot"
+    },
+    {
       "lib": "pw",
       "name": "Bouncing Baby Storytime",
       "date": "2026-12-22",
@@ -9261,6 +8711,40 @@ STORYTIME.months["2026-12"] = {
       ],
       "eventId": "6a3d83ea4407827f8aa7611e",
       "note": "Enjoy songs, fingerplays, books, and more with your baby. All children are welcome. Geared toward pre-walkers."
+    },
+    {
+      "lib": "vistacou",
+      "name": "Baby Storytime",
+      "date": "2026-12-22",
+      "time": "13:00",
+      "dur": 30,
+      "ages": [
+        "baby"
+      ],
+      "ageText": "Baby Storytime",
+      "lang": [
+        "en"
+      ],
+      "eventId": "6b148b726aa6bd003a32e4d8",
+      "note": "A lap sit storytime introducing board book stories, songs, and fingerplays. Geared toward pre-walkers."
+    },
+    {
+      "lib": "alliedga",
+      "name": "Lego Club",
+      "date": "2026-12-22",
+      "time": "14:30",
+      "dur": 60,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "…d our collection to build something unique. All ages welcome.",
+      "lang": [
+        "en"
+      ],
+      "eventId": "332626",
+      "note": "Free play with LEGO bricks and Duplos. Use your creativity and our collection to build something unique. All ages welcome."
     },
     {
       "lib": "potreroc",
@@ -9280,6 +8764,92 @@ STORYTIME.months["2026-12"] = {
       "note": "Stop by the library and create a fun craft you can take home afterwards. This program is free, while supplies last!"
     },
     {
+      "lib": "colleger",
+      "name": "LEGO Play Lab",
+      "date": "2026-12-22",
+      "time": "15:30",
+      "dur": 60,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "AI: open Lego build",
+      "lang": [
+        "en"
+      ],
+      "eventId": "313935",
+      "note": "Learn, play, and create with LEGOs! Children can build with LEGOs and display their creations in the library."
+    },
+    {
+      "lib": "lajollar",
+      "name": "Drop-In Craft Tuesdays",
+      "date": "2026-12-22",
+      "time": "16:00",
+      "dur": 60,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "Join us for drop-in craft Tuesdays. Kids of all ages can make a craft to take with them. All sup…",
+      "lang": [
+        "en"
+      ],
+      "eventId": "326502",
+      "note": "Join us for drop-in craft Tuesdays. Kids of all ages can make a craft to take with them. All supplies provided. No reservations needed."
+    },
+    {
+      "lib": "lindavis",
+      "name": "Crafts for Kids with Mr. Luan",
+      "date": "2026-12-22",
+      "time": "16:00",
+      "dur": 45,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "4 to 8 years",
+      "lang": [
+        "en"
+      ],
+      "eventId": "324437",
+      "note": "Stretch your imagination and discover the artist within you've always known existed! Create fabulous crafts! In this program, get detailed instructions on how t"
+    },
+    {
+      "lib": "skylineh",
+      "name": "Family and Friends Holiday Card Craft Night!",
+      "date": "2026-12-22",
+      "time": "17:00",
+      "dur": 120,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "Family and Friends Holiday Card Craft Night!",
+      "lang": [
+        "en"
+      ],
+      "eventId": "442055",
+      "note": "Make holiday cards together! Snacks provided! All ages."
+    },
+    {
+      "lib": "pointlom",
+      "name": "Pajama Storytime",
+      "date": "2026-12-22",
+      "time": "17:30",
+      "dur": 30,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "",
+      "lang": [
+        "en"
+      ],
+      "eventId": "322267",
+      "note": "Come enjoy a pajama storytime with us in the cozy, downstairs reading nook! Get ready in your pajamas (or comfy clothes) to enjoy an evening Storytime in the li"
+    },
+    {
       "lib": "springva",
       "name": "Pajama Bilingual Storytime | Cuentos Bilingües en Pijamas",
       "date": "2026-12-22",
@@ -9297,6 +8867,144 @@ STORYTIME.months["2026-12"] = {
       "note": "Join us to Shake your sillies out with music and dancing, followed by a cozy story time in Spanish & English. Everyone is invited to wear your pajamas and bring"
     },
     {
+      "lib": "pacifich",
+      "name": "Pajama Storytime",
+      "date": "2026-12-22",
+      "time": "18:30",
+      "dur": 30,
+      "ages": [
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "…0-7 p.m. for stories and songs selected for toddlers and preschoolers. Shhhh! Don’t tell them w…",
+      "lang": [
+        "en"
+      ],
+      "eventId": "314579",
+      "note": "Get those slippers kickin' at Pajama Storytime! Join Ms. Maureen every Tuesday from 6:30-7 p.m. for stories and songs selected for toddlers and preschoolers. Sh"
+    },
+    {
+      "lib": "sm",
+      "name": "Pajama Storytime",
+      "date": "2026-12-22",
+      "time": "18:30",
+      "dur": 30,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "",
+      "lang": [
+        "en"
+      ],
+      "eventId": "364083",
+      "note": "Put on your favorite PJs and join Ms. Carrie in the Community Room Tuesday evenings for a pajama storytime."
+    },
+    {
+      "lib": "carmelva",
+      "name": "Family Storytime",
+      "date": "2026-12-23",
+      "time": "10:00",
+      "dur": 60,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "ages 3-5",
+      "lang": [
+        "en"
+      ],
+      "eventId": "459102",
+      "note": "Join us for an exciting morning of stories and songs! This storytime is geared toward ages 3-5, but the whole family is welcome to join in the fun! Programs are"
+    },
+    {
+      "lib": "cm",
+      "name": "Preschool Storytime",
+      "date": "2026-12-23",
+      "time": "10:00",
+      "dur": 30,
+      "ages": [
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "ages 2-4",
+      "lang": [
+        "en"
+      ],
+      "eventId": "317597",
+      "note": "Join us for a fun and educational storytime featuring songs, nursery rhymes, and picture books. Remember, storytime (reading) is important for brain development"
+    },
+    {
+      "lib": "colleger",
+      "name": "Stay & Play Storytime",
+      "date": "2026-12-23",
+      "time": "10:00",
+      "dur": 120,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "0-5 years",
+      "lang": [
+        "en"
+      ],
+      "eventId": "381404",
+      "note": "Welcome families to Stay and Play! This program is focused towards children 0-5 years old and their caregivers. Every week we will offer snacks and refreshments"
+    },
+    {
+      "lib": "loganhei",
+      "name": "Dance It Out! Bilingual Storytime /¡Baila Conmigo! Hora de cuentos bilingüe",
+      "date": "2026-12-23",
+      "time": "10:00",
+      "dur": 60,
+      "ages": [
+        "toddler"
+      ],
+      "ageText": "…this dancing storytime that geared towards toddlers and their parents. Enjoy new and classic s…",
+      "lang": [
+        "en",
+        "es"
+      ],
+      "eventId": "403883",
+      "note": "Join us in this dancing storytime that geared towards toddlers and their parents. Enjoy new and classic stories of all kinds and get ready to get all those wigg"
+    },
+    {
+      "lib": "missionh",
+      "name": "Preschool Storytime",
+      "date": "2026-12-23",
+      "time": "10:00",
+      "dur": 45,
+      "ages": [
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "for ages 2-5",
+      "lang": [
+        "en"
+      ],
+      "eventId": "317094",
+      "note": "Dance, sing, laugh, and enjoy engaging stories with Carrie The Librarian! This program is recommended for ages 2-5 but all ages are welcome at this fun weekly p"
+    },
+    {
+      "lib": "nu",
+      "name": "Storytime Stomp",
+      "date": "2026-12-23",
+      "time": "10:00",
+      "dur": 30,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "…ractive program is designed for children of all ages to explore the joy of movement, music, and…",
+      "lang": [
+        "en"
+      ],
+      "eventId": "341083",
+      "note": "This lively and interactive program is designed for children of all ages to explore the joy of movement, music, and creative expression. Join the fun and enjoy "
+    },
+    {
       "lib": "cardiffb",
       "name": "Baby Storytime",
       "date": "2026-12-23",
@@ -9312,6 +9020,24 @@ STORYTIME.months["2026-12"] = {
       ],
       "eventId": "696030e66f926136000f230e",
       "note": "A lap-sit storytime introducing board books, songs, and fingerplays. Storytime will be followed by a playtime including shakers, sensory balls, and blocks. This"
+    },
+    {
+      "lib": "central",
+      "name": "Stay and Play Storytime at Central Library",
+      "date": "2026-12-23",
+      "time": "10:30",
+      "dur": 60,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "Ages 0-5",
+      "lang": [
+        "en"
+      ],
+      "eventId": "468485",
+      "note": "(Ages 0-5, with caregiver participation) Stay and Play at the library with us! Come and enjoy our early literacy rich environment of learning through play! 10:3"
     },
     {
       "lib": "delmarco",
@@ -9365,6 +9091,41 @@ STORYTIME.months["2026-12"] = {
       "note": "Join us for stories, songs, and fun with friends! The first Wednesday of each month will be bilingual preschool storytime."
     },
     {
+      "lib": "kensingt",
+      "name": "Story Time at the Park",
+      "date": "2026-12-23",
+      "time": "10:30",
+      "dur": 60,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "",
+      "lang": [
+        "en"
+      ],
+      "eventId": "428487",
+      "note": "Grab a blanket and enjoy Story Time out in the park! Our story time events are filled with fun songs to sing and dance to; stories that are vivid and cater to E"
+    },
+    {
+      "lib": "lajollar",
+      "name": "Bilingual Storytime: French (L'Heure de Conte Bilingue: Français)",
+      "date": "2026-12-23",
+      "time": "10:30",
+      "dur": 30,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "This bilingual program is designed for preschool children to experience both English and Fre…",
+      "lang": [
+        "en",
+        "fr"
+      ],
+      "eventId": "324394",
+      "note": "This bilingual program is designed for preschool children to experience both English and French in a fun, engaging setting. During each session, we will read st"
+    },
+    {
       "lib": "lemongro",
       "name": "Family Storytime",
       "date": "2026-12-23",
@@ -9383,6 +9144,24 @@ STORYTIME.months["2026-12"] = {
       "note": "Join us for stories, songs, crafts, and fun! Babies, toddlers, and preschoolers are all welcome."
     },
     {
+      "lib": "missionv",
+      "name": "Dance Pants",
+      "date": "2026-12-23",
+      "time": "10:30",
+      "dur": 45,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "Recommended for babies, toddlers, and preschoolers, this simple da…",
+      "lang": [
+        "en"
+      ],
+      "eventId": "318917",
+      "note": "Recommended for babies, toddlers, and preschoolers, this simple dance program will feature songs such as \"The Wheels on the Bus,\" \"Baby Shark,\" and more. Famili"
+    },
+    {
       "lib": "descanso",
       "name": "Toddler & Preschool Storytime",
       "date": "2026-12-23",
@@ -9398,6 +9177,41 @@ STORYTIME.months["2026-12"] = {
       ],
       "eventId": "6ab6abd894b74515467b7db9",
       "note": "Toddlers and preschoolers learn new words through stories, songs, and playtime every week."
+    },
+    {
+      "lib": "mm",
+      "name": "Bumblebee Toddler and Preschool Story Time",
+      "date": "2026-12-23",
+      "time": "11:00",
+      "dur": 45,
+      "ages": [
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "Bumblebee Toddler and Preschool Story Time",
+      "lang": [
+        "en"
+      ],
+      "eventId": "449484",
+      "note": "Join us for Bumblebee Toddler and Preschool Storytime. Enjoy children's stories and songs geared toward toddlers and preschool age children. All ages are welcom"
+    },
+    {
+      "lib": "lajollar",
+      "name": "Songs and Stories with Ms Amy",
+      "date": "2026-12-23",
+      "time": "12:00",
+      "dur": 60,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "ages 5 and under",
+      "lang": [
+        "en"
+      ],
+      "eventId": "391882",
+      "note": "Read along and sing for this fun interactive storytime. We will read picture books, move our bodies, act out stories, and sing fun songs and silly rhymes to bui"
     },
     {
       "lib": "encinita",
@@ -9418,6 +9232,22 @@ STORYTIME.months["2026-12"] = {
       "note": "Friendly, Love on a Leash, therapy dogs are waiting patiently to hear stories! Children of all ages are welcomed to come practice their reading skills and make "
     },
     {
+      "lib": "missionh",
+      "name": "LEGO Power Hour",
+      "date": "2026-12-23",
+      "time": "15:30",
+      "dur": 60,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "AI: open Lego build",
+      "lang": [
+        "en"
+      ],
+      "eventId": "317492",
+      "note": "Join us every Wednesday for LEGO Power Hour! Build your own creations to display in our library."
+    },
+    {
       "lib": "pw",
       "name": "STEAM Kids",
       "date": "2026-12-23",
@@ -9432,6 +9262,56 @@ STORYTIME.months["2026-12"] = {
       ],
       "eventId": "6ae3c3bbde685359098c8205",
       "note": "Kids, enjoy a fun STEAM themed activity every week"
+    },
+    {
+      "lib": "lajollar",
+      "name": "Lego Builders Club",
+      "date": "2026-12-23",
+      "time": "16:00",
+      "dur": 60,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "Children of all ages learn, play, & create with Legos! Duplos av…",
+      "lang": [
+        "en"
+      ],
+      "eventId": "323912",
+      "note": "Children of all ages learn, play, & create with Legos! Duplos available for younger kids. Creations to be displayed in the library every week."
+    },
+    {
+      "lib": "mountain",
+      "name": "Kids Craft",
+      "date": "2026-12-23",
+      "time": "16:00",
+      "dur": 60,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "AI: weekly kids craft",
+      "lang": [
+        "en"
+      ],
+      "eventId": "327014",
+      "note": "Join us every Wednesday for a fun craft project. Everything will be provided free of charge."
+    },
+    {
+      "lib": "sanysidr",
+      "name": "LEGO Creators Club",
+      "date": "2026-12-23",
+      "time": "16:00",
+      "dur": 90,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "4 - 14 years",
+      "lang": [
+        "en"
+      ],
+      "eventId": "442910",
+      "note": "CREATE - SHARE - PLAY! All \"master builders\" are welcome to take on a LEGO challenge each session, or build something unique, working together or solo. For chil"
     },
     {
       "lib": "cardiffb",
@@ -9516,6 +9396,22 @@ STORYTIME.months["2026-12"] = {
       "note": "Come join us for a joyful preschool storytime filled with stories, songs, and fun movement activities followed by a fun craft."
     },
     {
+      "lib": "pinevall",
+      "name": "Christmas Dino Storytime",
+      "date": "2026-12-24",
+      "time": "10:30",
+      "dur": 60,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "Kids",
+      "lang": [
+        "en"
+      ],
+      "eventId": "6b19a9e9c6bedf2beeee80bd",
+      "note": "Join us on Christmas Eve morning for a merry mix of dinosaur-themed stories, songs, and festive fun that will delight young dinosaur lovers and their families."
+    },
+    {
       "lib": "pw",
       "name": "Rocking Toddler Storytime",
       "date": "2026-12-24",
@@ -9530,22 +9426,6 @@ STORYTIME.months["2026-12"] = {
       ],
       "eventId": "695822fe6f926136000de8d7",
       "note": "Enjoy storytime for your toddler every Thursday!"
-    },
-    {
-      "lib": "valleyce",
-      "name": "Play-to-Learn",
-      "date": "2026-12-24",
-      "time": "10:30",
-      "dur": 60,
-      "ages": [
-        "preschool"
-      ],
-      "ageText": "Kids",
-      "lang": [
-        "en"
-      ],
-      "eventId": "694f2b47d875af6300d1b8b1",
-      "note": "Join us on Thursdays where your child can explore independent learning stations and participate in activities that promote socialization, motor skills, and more"
     },
     {
       "lib": "crestcou",
@@ -9597,45 +9477,11 @@ STORYTIME.months["2026-12"] = {
       "note": "Enjoy a free hour of Lego fun! Featuring weekly challenges, Let’s Create!"
     },
     {
-      "lib": "julianco",
-      "name": "Free Play Friday!",
-      "date": "2026-12-25",
-      "time": "10:30",
-      "dur": 90,
-      "ages": [
-        "baby",
-        "toddler",
-        "preschool"
-      ],
-      "ageText": "AI: free-play sensory/educational toys",
-      "lang": [
-        "en"
-      ],
-      "eventId": "6ad26fb79dbc2b002c8f12cb",
-      "note": "Join us at 10:30 to explore, learn, and play with a variety of sensory and educational toys and activities."
-    },
-    {
-      "lib": "pw",
-      "name": "Preschool Play",
-      "date": "2026-12-25",
-      "time": "10:30",
-      "dur": 60,
-      "ages": [
-        "preschool"
-      ],
-      "ageText": "Preschool Play",
-      "lang": [
-        "en"
-      ],
-      "eventId": "6958224f8b29ea2800c720c6",
-      "note": "Music and early learning activities for toddlers and preschoolers."
-    },
-    {
       "lib": "descanso",
       "name": "Make & Take Craft",
       "date": "2026-12-26",
-      "time": "08:00",
-      "dur": 60,
+      "time": "10:00",
+      "dur": 420,
       "ages": [
         "preschool"
       ],
@@ -9645,6 +9491,24 @@ STORYTIME.months["2026-12"] = {
       ],
       "eventId": "698285bd707481383708c545",
       "note": "Come in with the kids and enjoy a self guided craft that's available all day long. Each week features a different theme. We look forward to seeing you here."
+    },
+    {
+      "lib": "missionh",
+      "name": "Dance Pants Bash!",
+      "date": "2026-12-26",
+      "time": "10:00",
+      "dur": 30,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "AI: dance party + storytime for littles",
+      "lang": [
+        "en"
+      ],
+      "eventId": "317383",
+      "note": "Bring the littles and come for a fun dance party and maybe a storytime! We will dance to fun songs, use egg shakers, and dance with bubbles!"
     },
     {
       "lib": "pinevall",
@@ -9661,6 +9525,56 @@ STORYTIME.months["2026-12"] = {
       ],
       "eventId": "694c703494297d3600a190b6",
       "note": "Take home a new craft every week! Fun and creativity to enjoy at the library or at home."
+    },
+    {
+      "lib": "kensingt",
+      "name": "Saturday Story Time",
+      "date": "2026-12-26",
+      "time": "10:30",
+      "dur": 60,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "",
+      "lang": [
+        "en"
+      ],
+      "eventId": "431476",
+      "note": "Grab a blanket and enjoy Story Time out in the park! Our story time events are filled with fun songs to sing and dance to; stories that are vivid and cater to E"
+    },
+    {
+      "lib": "lindavis",
+      "name": "Preschool Storytime with Mr. Luan (IN-PERSON)",
+      "date": "2026-12-26",
+      "time": "10:30",
+      "dur": 45,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "ages 4 to 6",
+      "lang": [
+        "en"
+      ],
+      "eventId": "324205",
+      "note": "These Storytimes, good for kids ages 4 to 6, are fun, kinetic, and humorous experiences! I make it a point not just to read books, but to perform them as well! "
+    },
+    {
+      "lib": "mountain",
+      "name": "Lego and Rokenbok Club",
+      "date": "2026-12-26",
+      "time": "10:30",
+      "dur": 90,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "AI: Lego/Rokenbok club",
+      "lang": [
+        "en"
+      ],
+      "eventId": "327264",
+      "note": "Join us every Saturday from 10:30am-12pm for Lego and Rokenbok Club! Patrons will be able to build at their own pace. We will provide a lego square to build on "
     },
     {
       "lib": "pw",
@@ -9749,19 +9663,39 @@ STORYTIME.months["2026-12"] = {
     },
     {
       "lib": "pw",
-      "name": "Baby Storytime",
+      "name": "Spanish Bilingual Baby & Toddler Storytime",
       "date": "2026-12-28",
       "time": "11:00",
       "dur": 30,
       "ages": [
-        "baby"
+        "baby",
+        "toddler"
       ],
-      "ageText": "Baby Storytime",
+      "ageText": "Spanish Bilingual Baby & Toddler Storytime",
+      "lang": [
+        "en",
+        "es"
+      ],
+      "eventId": "6b0b31f00970bb003235b3d1",
+      "note": "Enjoy songs, fingerplays, and books in English and Spanish with your baby and toddler"
+    },
+    {
+      "lib": "colleger",
+      "name": "Zen Garden Workshop with Family Friendly Reiki",
+      "date": "2026-12-28",
+      "time": "13:00",
+      "dur": 90,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "Zen Garden Workshop with Family Friendly Reiki",
       "lang": [
         "en"
       ],
-      "eventId": "695823e76724c63d00e9d7e8",
-      "note": "Enjoy songs, fingerplays, books, and more with your baby. All children are welcome. Geared toward pre-walkers."
+      "eventId": "439974",
+      "note": "Slow down during the busy holidays. We'll start with a gentle Reiki session with storytelling, breathing, and a short guided meditation. Then kids will make the"
     },
     {
       "lib": "julianco",
@@ -9796,6 +9730,91 @@ STORYTIME.months["2026-12"] = {
       "note": "We’ll provide a theme and materials, you bring your imagination! Stations will be set up for kids to create and experiment with the craft of the day, which they"
     },
     {
+      "lib": "lindavis",
+      "name": "Live Interactive Video Preschool/Kindergarten Storytime with Mr. Luan",
+      "date": "2026-12-29",
+      "time": "10:30",
+      "dur": 45,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "ages 4 to 6",
+      "lang": [
+        "en"
+      ],
+      "eventId": "324175",
+      "note": "My Live Interactive Video Preschool/Kindergarten Storytimes, good for kids ages 4 to 6, are fun, kinetic, and humorous experiences! I make it a point not just t"
+    },
+    {
+      "lib": "mountain",
+      "name": "Music and Motion",
+      "date": "2026-12-29",
+      "time": "11:30",
+      "dur": 45,
+      "ages": [
+        "baby",
+        "toddler"
+      ],
+      "ageText": "…tion! This program is designed to introduce babies and toddlers to music, dance and instrument…",
+      "lang": [
+        "en"
+      ],
+      "eventId": "326996",
+      "note": "Come join us every Tuesday at 11:30am for Music and Motion! This program is designed to introduce babies and toddlers to music, dance and instruments. We will l"
+    },
+    {
+      "lib": "lajollar",
+      "name": "Storytime with Ms Teri",
+      "date": "2026-12-29",
+      "time": "12:00",
+      "dur": 30,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "",
+      "lang": [
+        "en"
+      ],
+      "eventId": "326630",
+      "note": "Come one, come all to this story time designed for little ones and their caregivers. Enjoy songs, rhymes, and books with captivating illustrations."
+    },
+    {
+      "lib": "nu",
+      "name": "Toddler Storytime",
+      "date": "2026-12-29",
+      "time": "12:00",
+      "dur": 30,
+      "ages": [
+        "toddler"
+      ],
+      "ageText": "Toddler Storytime",
+      "lang": [
+        "en"
+      ],
+      "eventId": "341036",
+      "note": "Join in as we read, sing, dance, and play at Toddler Storytime! Come and build essential early literacy skills and foster a love of reading."
+    },
+    {
+      "lib": "nu",
+      "name": "Stay and Play",
+      "date": "2026-12-29",
+      "time": "12:30",
+      "dur": 30,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "Stay and Play",
+      "lang": [
+        "en"
+      ],
+      "eventId": "341016",
+      "note": "Stay and Play is a relaxed playtime designed for babies, toddlers, and their caregivers. Little ones can explore toys, practice new skills, and interact with ot"
+    },
+    {
       "lib": "pw",
       "name": "Bouncing Baby Storytime",
       "date": "2026-12-29",
@@ -9810,6 +9829,40 @@ STORYTIME.months["2026-12"] = {
       ],
       "eventId": "6a3d83ea4407827f8aa7611f",
       "note": "Enjoy songs, fingerplays, books, and more with your baby. All children are welcome. Geared toward pre-walkers."
+    },
+    {
+      "lib": "vistacou",
+      "name": "Baby Storytime",
+      "date": "2026-12-29",
+      "time": "13:00",
+      "dur": 30,
+      "ages": [
+        "baby"
+      ],
+      "ageText": "Baby Storytime",
+      "lang": [
+        "en"
+      ],
+      "eventId": "6b148b726aa6bd003a32e4d9",
+      "note": "A lap sit storytime introducing board book stories, songs, and fingerplays. Geared toward pre-walkers."
+    },
+    {
+      "lib": "alliedga",
+      "name": "Lego Club",
+      "date": "2026-12-29",
+      "time": "14:30",
+      "dur": 60,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "…d our collection to build something unique. All ages welcome.",
+      "lang": [
+        "en"
+      ],
+      "eventId": "332627",
+      "note": "Free play with LEGO bricks and Duplos. Use your creativity and our collection to build something unique. All ages welcome."
     },
     {
       "lib": "potreroc",
@@ -9829,6 +9882,262 @@ STORYTIME.months["2026-12"] = {
       "note": "Stop by the library and create a fun craft you can take home afterwards. This program is free, while supplies last!"
     },
     {
+      "lib": "4s",
+      "name": "GROWTH MINDSET WORKSHOP",
+      "date": "2026-12-29",
+      "time": "15:30",
+      "dur": 60,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "Kids",
+      "lang": [
+        "en"
+      ],
+      "eventId": "6b0dccdfd1d542002cca546a",
+      "note": "Come join us to explore growth and fixed mindsets build confidence, and created a fun craft to take home! Hosted by DNHS Youth Development Outreach"
+    },
+    {
+      "lib": "colleger",
+      "name": "LEGO Play Lab",
+      "date": "2026-12-29",
+      "time": "15:30",
+      "dur": 60,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "AI: open Lego build",
+      "lang": [
+        "en"
+      ],
+      "eventId": "313936",
+      "note": "Learn, play, and create with LEGOs! Children can build with LEGOs and display their creations in the library."
+    },
+    {
+      "lib": "lajollar",
+      "name": "Drop-In Craft Tuesdays: New Year's Eve Clock",
+      "date": "2026-12-29",
+      "time": "16:00",
+      "dur": 60,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "Join us for drop-in craft Tuesdays. Kids of all ages can make a craft to take with them. All sup…",
+      "lang": [
+        "en"
+      ],
+      "eventId": "326503",
+      "note": "Join us for drop-in craft Tuesdays. Kids of all ages can make a craft to take with them. All supplies provided. No reservations needed. This week's craft: New Y"
+    },
+    {
+      "lib": "lindavis",
+      "name": "Crafts for Kids with Mr. Luan",
+      "date": "2026-12-29",
+      "time": "16:00",
+      "dur": 45,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "4 to 8 years",
+      "lang": [
+        "en"
+      ],
+      "eventId": "324438",
+      "note": "Stretch your imagination and discover the artist within you've always known existed! Create fabulous crafts! In this program, get detailed instructions on how t"
+    },
+    {
+      "lib": "pointlom",
+      "name": "Pajama Storytime",
+      "date": "2026-12-29",
+      "time": "17:30",
+      "dur": 30,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "",
+      "lang": [
+        "en"
+      ],
+      "eventId": "322268",
+      "note": "Come enjoy a pajama storytime with us in the cozy, downstairs reading nook! Get ready in your pajamas (or comfy clothes) to enjoy an evening Storytime in the li"
+    },
+    {
+      "lib": "pacifich",
+      "name": "Pajama Storytime",
+      "date": "2026-12-29",
+      "time": "18:30",
+      "dur": 30,
+      "ages": [
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "…0-7 p.m. for stories and songs selected for toddlers and preschoolers. Shhhh! Don’t tell them w…",
+      "lang": [
+        "en"
+      ],
+      "eventId": "314580",
+      "note": "Get those slippers kickin' at Pajama Storytime! Join Ms. Maureen every Tuesday from 6:30-7 p.m. for stories and songs selected for toddlers and preschoolers. Sh"
+    },
+    {
+      "lib": "sm",
+      "name": "Pajama Storytime",
+      "date": "2026-12-29",
+      "time": "18:30",
+      "dur": 30,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "",
+      "lang": [
+        "en"
+      ],
+      "eventId": "364082",
+      "note": "Put on your favorite PJs and join Ms. Carrie in the Community Room Tuesday evenings for a pajama storytime."
+    },
+    {
+      "lib": "carmelva",
+      "name": "Family Storytime",
+      "date": "2026-12-30",
+      "time": "10:00",
+      "dur": 60,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "ages 3-5",
+      "lang": [
+        "en"
+      ],
+      "eventId": "459103",
+      "note": "Join us for an exciting morning of stories and songs! This storytime is geared toward ages 3-5, but the whole family is welcome to join in the fun! Programs are"
+    },
+    {
+      "lib": "clairemo",
+      "name": "Baby/Toddler Storytime with Stay and Play at 10:00 am",
+      "date": "2026-12-30",
+      "time": "10:00",
+      "dur": 60,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "Baby/Toddler Storytime with Stay and Play at 10:00 am",
+      "lang": [
+        "en"
+      ],
+      "eventId": "464001",
+      "note": "The sessions are exactly the same. Ms. Joyce reads simple books; we sing songs, do bouncy rhymes, fingerplays, shake our shakers and have fun! Afterwards educat"
+    },
+    {
+      "lib": "cm",
+      "name": "Preschool Storytime",
+      "date": "2026-12-30",
+      "time": "10:00",
+      "dur": 30,
+      "ages": [
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "ages 2-4",
+      "lang": [
+        "en"
+      ],
+      "eventId": "317598",
+      "note": "Join us for a fun and educational storytime featuring songs, nursery rhymes, and picture books. Remember, storytime (reading) is important for brain development"
+    },
+    {
+      "lib": "colleger",
+      "name": "Stay & Play Storytime",
+      "date": "2026-12-30",
+      "time": "10:00",
+      "dur": 120,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "0-5 years",
+      "lang": [
+        "en"
+      ],
+      "eventId": "381405",
+      "note": "Welcome families to Stay and Play! This program is focused towards children 0-5 years old and their caregivers. Every week we will offer snacks and refreshments"
+    },
+    {
+      "lib": "loganhei",
+      "name": "Countdown to New Years! Dance It Out! Bilingual Storytime /¡Baila Conmigo! Hora de cuentos bilingüe",
+      "date": "2026-12-30",
+      "time": "10:00",
+      "dur": 60,
+      "ages": [
+        "toddler"
+      ],
+      "ageText": "…this dancing storytime that geared towards toddlers and their parents. Enjoy new and classic s…",
+      "lang": [
+        "en",
+        "es"
+      ],
+      "eventId": "403884",
+      "note": "Join us in this dancing storytime that geared towards toddlers and their parents. Enjoy new and classic stories of all kinds and get ready to get all those wigg"
+    },
+    {
+      "lib": "missionh",
+      "name": "Preschool Storytime",
+      "date": "2026-12-30",
+      "time": "10:00",
+      "dur": 45,
+      "ages": [
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "for ages 2-5",
+      "lang": [
+        "en"
+      ],
+      "eventId": "317095",
+      "note": "Dance, sing, laugh, and enjoy engaging stories with Carrie The Librarian! This program is recommended for ages 2-5 but all ages are welcome at this fun weekly p"
+    },
+    {
+      "lib": "nu",
+      "name": "Storytime Stomp",
+      "date": "2026-12-30",
+      "time": "10:00",
+      "dur": 30,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "…ractive program is designed for children of all ages to explore the joy of movement, music, and…",
+      "lang": [
+        "en"
+      ],
+      "eventId": "341084",
+      "note": "This lively and interactive program is designed for children of all ages to explore the joy of movement, music, and creative expression. Join the fun and enjoy "
+    },
+    {
+      "lib": "pacificb",
+      "name": "Toddler Time New Year's Dance Party!",
+      "date": "2026-12-30",
+      "time": "10:00",
+      "dur": 30,
+      "ages": [
+        "toddler"
+      ],
+      "ageText": "Toddler Time New Year's Dance Party!",
+      "lang": [
+        "en"
+      ],
+      "eventId": "327109",
+      "note": "Join us for an early New Year's Celebration for the little ones. We will make Pom Pom Poppers and have a count down to celebrate."
+    },
+    {
       "lib": "cardiffb",
       "name": "Baby Storytime",
       "date": "2026-12-30",
@@ -9844,6 +10153,24 @@ STORYTIME.months["2026-12"] = {
       ],
       "eventId": "696030e66f926136000f230f",
       "note": "A lap-sit storytime introducing board books, songs, and fingerplays. Storytime will be followed by a playtime including shakers, sensory balls, and blocks. This"
+    },
+    {
+      "lib": "central",
+      "name": "Stay and Play Storytime at Central Library",
+      "date": "2026-12-30",
+      "time": "10:30",
+      "dur": 60,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "Ages 0-5",
+      "lang": [
+        "en"
+      ],
+      "eventId": "468486",
+      "note": "(Ages 0-5, with caregiver participation) Stay and Play at the library with us! Come and enjoy our early literacy rich environment of learning through play! 10:3"
     },
     {
       "lib": "delmarco",
@@ -9898,6 +10225,24 @@ STORYTIME.months["2026-12"] = {
       "note": "Join us for stories, songs, and fun with friends! The first Wednesday of each month will be bilingual preschool storytime."
     },
     {
+      "lib": "kensingt",
+      "name": "Story Time at the Park",
+      "date": "2026-12-30",
+      "time": "10:30",
+      "dur": 60,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "",
+      "lang": [
+        "en"
+      ],
+      "eventId": "428488",
+      "note": "Grab a blanket and enjoy Story Time out in the park! Our story time events are filled with fun songs to sing and dance to; stories that are vivid and cater to E"
+    },
+    {
       "lib": "lemongro",
       "name": "Family Storytime",
       "date": "2026-12-30",
@@ -9916,6 +10261,61 @@ STORYTIME.months["2026-12"] = {
       "note": "Join us for stories, songs, crafts, and fun! Babies, toddlers, and preschoolers are all welcome."
     },
     {
+      "lib": "missionv",
+      "name": "Dance Pants",
+      "date": "2026-12-30",
+      "time": "10:30",
+      "dur": 45,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "Recommended for babies, toddlers, and preschoolers, this simple da…",
+      "lang": [
+        "en"
+      ],
+      "eventId": "318918",
+      "note": "Recommended for babies, toddlers, and preschoolers, this simple dance program will feature songs such as \"The Wheels on the Bus,\" \"Baby Shark,\" and more. Famili"
+    },
+    {
+      "lib": "otaymesa",
+      "name": "Bilingual Storytime / Hora de Cuento Bilingüe",
+      "date": "2026-12-30",
+      "time": "10:30",
+      "dur": 30,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "",
+      "lang": [
+        "en",
+        "es"
+      ],
+      "eventId": "318229",
+      "note": "Families are invited to enjoy engaging stories and fun songs with our Youth Services Librarian, Ms. Jackie, and her jarana. Estamos cordialmente invitando a tod"
+    },
+    {
+      "lib": "clairemo",
+      "name": "Baby/Toddler Storytime with Stay and Play at 11:00",
+      "date": "2026-12-30",
+      "time": "11:00",
+      "dur": 60,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "Baby/Toddler Storytime with Stay and Play at 11:00",
+      "lang": [
+        "en"
+      ],
+      "eventId": "464004",
+      "note": "The sessions are exactly the same. Ms. Joyce reads simple books; we sing songs, do bouncy rhymes, fingerplays, shake our shakers and have fun! Afterwards educat"
+    },
+    {
       "lib": "descanso",
       "name": "Toddler & Preschool Storytime",
       "date": "2026-12-30",
@@ -9931,6 +10331,42 @@ STORYTIME.months["2026-12"] = {
       ],
       "eventId": "6ab6abd894b74515467b7dba",
       "note": "Toddlers and preschoolers learn new words through stories, songs, and playtime every week."
+    },
+    {
+      "lib": "lajollar",
+      "name": "Noon Years Eve Party",
+      "date": "2026-12-30",
+      "time": "11:00",
+      "dur": 60,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "ages 0+",
+      "lang": [
+        "en"
+      ],
+      "eventId": "424201",
+      "note": "Ring in the New Year at the Library! Enjoy a story and dance the year away to music before counting down to noon as the \"ball\" drops. Snacks provided. For kids "
+    },
+    {
+      "lib": "pacifich",
+      "name": "Noon Year's Celebration & Craft",
+      "date": "2026-12-30",
+      "time": "11:30",
+      "dur": 60,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "AI: New Year craft party for the littles",
+      "lang": [
+        "en"
+      ],
+      "eventId": "327549",
+      "note": "Join Ms. Maureen in celebrating the New Year by crafting a special New Year's hat and noisemaker! Great fun for the littles! Everyone welcome! Follow us on Inst"
     },
     {
       "lib": "delmarco",
@@ -9951,6 +10387,22 @@ STORYTIME.months["2026-12"] = {
       "note": "Join us monthly for this mesmerizing Japanese storytelling tradition presented by Write Out Loud San Diego! Children of all ages welcome."
     },
     {
+      "lib": "missionh",
+      "name": "LEGO Power Hour",
+      "date": "2026-12-30",
+      "time": "15:30",
+      "dur": 60,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "AI: open Lego build",
+      "lang": [
+        "en"
+      ],
+      "eventId": "317493",
+      "note": "Join us every Wednesday for LEGO Power Hour! Build your own creations to display in our library."
+    },
+    {
       "lib": "pw",
       "name": "STEAM Kids",
       "date": "2026-12-30",
@@ -9965,6 +10417,40 @@ STORYTIME.months["2026-12"] = {
       ],
       "eventId": "6ae3c3bbde685359098c8206",
       "note": "Kids, enjoy a fun STEAM themed activity every week"
+    },
+    {
+      "lib": "lajollar",
+      "name": "Lego Builders Club",
+      "date": "2026-12-30",
+      "time": "16:00",
+      "dur": 60,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "Children of all ages learn, play, & create with Legos! Duplos av…",
+      "lang": [
+        "en"
+      ],
+      "eventId": "326642",
+      "note": "Children of all ages learn, play, & create with Legos! Duplos available for younger kids. Creations to be displayed in the library every week."
+    },
+    {
+      "lib": "mountain",
+      "name": "Kids Craft",
+      "date": "2026-12-30",
+      "time": "16:00",
+      "dur": 60,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "AI: weekly kids craft",
+      "lang": [
+        "en"
+      ],
+      "eventId": "327015",
+      "note": "Join us every Wednesday for a fun craft project. Everything will be provided free of charge."
     },
     {
       "lib": "cardiffb",
@@ -9998,6 +10484,24 @@ STORYTIME.months["2026-12"] = {
       ],
       "eventId": "6aecfad2de685359098e4811",
       "note": "Join us for stories, songs and dancing! Best for ages 2-4; no sign-up required. For this special storytime, we will also be creating a \"Noon Year's Eve\" party h"
+    },
+    {
+      "lib": "casadeor",
+      "name": "Noon Year's Eve Party for Kids!",
+      "date": "2026-12-31",
+      "time": "10:30",
+      "dur": 90,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "ages 8 and under",
+      "lang": [
+        "en"
+      ],
+      "eventId": "6b0206878b254c003adb02ba",
+      "note": "Ring in the New Year early with a magical performance, a fun craft, dancing, and a special countdown at noon! Designed for children ages 8 and under. Schedule 1"
     },
     {
       "lib": "imperial",
@@ -10050,38 +10554,6 @@ STORYTIME.months["2026-12"] = {
       "note": "Come join us for a joyful preschool storytime filled with stories, songs, and fun movement activities followed by a fun craft."
     },
     {
-      "lib": "pw",
-      "name": "Rocking Toddler Storytime",
-      "date": "2026-12-31",
-      "time": "10:30",
-      "dur": 30,
-      "ages": [
-        "toddler"
-      ],
-      "ageText": "Rocking Toddler Storytime",
-      "lang": [
-        "en"
-      ],
-      "eventId": "695822fe6f926136000de8d8",
-      "note": "Enjoy storytime for your toddler every Thursday!"
-    },
-    {
-      "lib": "valleyce",
-      "name": "Play-to-Learn",
-      "date": "2026-12-31",
-      "time": "10:30",
-      "dur": 60,
-      "ages": [
-        "preschool"
-      ],
-      "ageText": "Kids",
-      "lang": [
-        "en"
-      ],
-      "eventId": "694f2b47d875af6300d1b8b2",
-      "note": "Join us on Thursdays where your child can explore independent learning stations and participate in activities that promote socialization, motor skills, and more"
-    },
-    {
       "lib": "crestcou",
       "name": "Little Storytime",
       "date": "2026-12-31",
@@ -10097,6 +10569,22 @@ STORYTIME.months["2026-12"] = {
       ],
       "eventId": "6ad2aa6c9dbc2b002c8f25b2",
       "note": "Join us for stories, songs, and playtime in the library! Little Storytime helps foster a love of reading, build social skills, and promotes physical activity. T"
+    },
+    {
+      "lib": "elcajonc",
+      "name": "Noon Year's Eve Party!",
+      "date": "2026-12-31",
+      "time": "11:00",
+      "dur": 60,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "Kids",
+      "lang": [
+        "en"
+      ],
+      "eventId": "6b11b05c821b6e002c0df629",
+      "note": "Let's celebrate! Join us in celebrating the beginning of 2027 with stories, music, crafts and a countdown to noon! For kids and their families."
     },
     {
       "lib": "ranchos2",
@@ -10115,6 +10603,22 @@ STORYTIME.months["2026-12"] = {
       ],
       "eventId": "6afb96a0be8bbf00683bb6bf",
       "note": "Blast into the new year with a rootin'-tootin', out-of-this-world celebration inspired by our favorite space rangers and cowpokes! Families with children ages 8"
+    },
+    {
+      "lib": "pw",
+      "name": "Frozen Noon Year’s Eve Party",
+      "date": "2026-12-31",
+      "time": "11:15",
+      "dur": 90,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "Kids",
+      "lang": [
+        "en"
+      ],
+      "eventId": "6b0b3484c5b980006d48ca7c",
+      "note": "Families, celebrate the New Year at noon with a very special guest! Enjoy music, magic, crafts and more."
     },
     {
       "lib": "bonitasu",
