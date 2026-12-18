@@ -7380,23 +7380,6 @@ STORYTIME.months["2026-12"] = {
       "note": "Calling all caregivers & babies! Come and join us for books, songs, fingerplays & fun! This is a twenty minute Storytime with 20 or so minutes of play time to f"
     },
     {
-      "lib": "cardiffb",
-      "name": "Preschool Storytime",
-      "date": "2026-12-18",
-      "time": "10:30",
-      "dur": 30,
-      "ages": [
-        "toddler",
-        "preschool"
-      ],
-      "ageText": "for ages 2-4",
-      "lang": [
-        "en"
-      ],
-      "eventId": "6ad14c4f9dbc2b002c8ee671",
-      "note": "Join us for stories, songs and dancing! Best for ages 2-4; no sign-up required."
-    },
-    {
       "lib": "delmarco",
       "name": "Family Play Time",
       "date": "2026-12-18",
@@ -7565,7 +7548,7 @@ STORYTIME.months["2026-12"] = {
     },
     {
       "lib": "uc",
-      "name": "Storytime",
+      "name": "Hanukkah Storytime",
       "date": "2026-12-18",
       "time": "10:30",
       "dur": 60,
@@ -7867,7 +7850,7 @@ STORYTIME.months["2026-12"] = {
     },
     {
       "lib": "casadeor",
-      "name": "Storytime and a craft!",
+      "name": "Storytime and a craft! : Sweaters",
       "date": "2026-12-19",
       "time": "10:30",
       "dur": 45,
@@ -8171,6 +8154,24 @@ STORYTIME.months["2026-12"] = {
       ],
       "eventId": "423984",
       "note": "Embrace the season's spirit and enjoy winter story & craft."
+    },
+    {
+      "lib": "lindavis",
+      "name": "Santa Visit and Storytime",
+      "date": "2026-12-19",
+      "time": "16:00",
+      "dur": 45,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "",
+      "lang": [
+        "en"
+      ],
+      "eventId": "422656",
+      "note": "Santa Claus is coming to town—this town! Join him as he tells a tale of wonder and good cheer and does magic tricks throughout! Then take photos with Jolly Ol’ "
     },
     {
       "lib": "julianco",
@@ -8613,6 +8614,24 @@ STORYTIME.months["2026-12"] = {
       "note": "Put on your favorite PJs and join Ms. Carrie in the Community Room Tuesday evenings for a pajama storytime."
     },
     {
+      "lib": "sr",
+      "name": "Pajama Storytime",
+      "date": "2026-12-22",
+      "time": "18:30",
+      "dur": 30,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "",
+      "lang": [
+        "en"
+      ],
+      "eventId": "412406",
+      "note": "Welcome to enjoy a pajama storytime with us in the cozy, space! Get ready in your pajamas (or comfy clothes) to enjoy an evening Storytime in the library, have "
+    },
+    {
       "lib": "carmelva",
       "name": "Family Storytime",
       "date": "2026-12-23",
@@ -8891,7 +8910,7 @@ STORYTIME.months["2026-12"] = {
     },
     {
       "lib": "mm",
-      "name": "Bumblebee Toddler and Preschool Story Time",
+      "name": "Bumblebee Toddler and Preschool Story Time at the Mira Mesa Community Park",
       "date": "2026-12-23",
       "time": "11:00",
       "dur": 45,
@@ -8899,7 +8918,7 @@ STORYTIME.months["2026-12"] = {
         "toddler",
         "preschool"
       ],
-      "ageText": "Bumblebee Toddler and Preschool Story Time",
+      "ageText": "Bumblebee Toddler and Preschool Story Time at the Mira Mesa Community Park",
       "lang": [
         "en"
       ],
@@ -9137,23 +9156,6 @@ STORYTIME.months["2026-12"] = {
       ],
       "eventId": "695822fe6f926136000de8d7",
       "note": "Enjoy storytime for your toddler every Thursday!"
-    },
-    {
-      "lib": "crestcou",
-      "name": "Little Storytime",
-      "date": "2026-12-24",
-      "time": "11:00",
-      "dur": 60,
-      "ages": [
-        "baby",
-        "toddler"
-      ],
-      "ageText": "…activity. This activity is friendly towards babies and toddlers along with their families.",
-      "lang": [
-        "en"
-      ],
-      "eventId": "6ad2aa6c9dbc2b002c8f25b1",
-      "note": "Join us for stories, songs, and playtime in the library! Little Storytime helps foster a love of reading, build social skills, and promotes physical activity. T"
     },
     {
       "lib": "cardiffb",
@@ -9694,6 +9696,24 @@ STORYTIME.months["2026-12"] = {
       ],
       "eventId": "364082",
       "note": "Put on your favorite PJs and join Ms. Carrie in the Community Room Tuesday evenings for a pajama storytime."
+    },
+    {
+      "lib": "sr",
+      "name": "Pajama Storytime",
+      "date": "2026-12-29",
+      "time": "18:30",
+      "dur": 30,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "",
+      "lang": [
+        "en"
+      ],
+      "eventId": "412407",
+      "note": "Welcome to enjoy a pajama storytime with us in the cozy, space! Get ready in your pajamas (or comfy clothes) to enjoy an evening Storytime in the library, have "
     },
     {
       "lib": "carmelva",
@@ -10263,23 +10283,6 @@ STORYTIME.months["2026-12"] = {
       ],
       "eventId": "6b1c55e81f9f9b2c4e15b47c",
       "note": "11:00 - 11:30 Crafts in the teen area 11:30 - 12:30 Dance party in the Community room Balloon Drop at Noon!"
-    },
-    {
-      "lib": "crestcou",
-      "name": "Little Storytime",
-      "date": "2026-12-31",
-      "time": "11:00",
-      "dur": 60,
-      "ages": [
-        "baby",
-        "toddler"
-      ],
-      "ageText": "…activity. This activity is friendly towards babies and toddlers along with their families.",
-      "lang": [
-        "en"
-      ],
-      "eventId": "6ad2aa6c9dbc2b002c8f25b2",
-      "note": "Join us for stories, songs, and playtime in the library! Little Storytime helps foster a love of reading, build social skills, and promotes physical activity. T"
     },
     {
       "lib": "elcajonc",

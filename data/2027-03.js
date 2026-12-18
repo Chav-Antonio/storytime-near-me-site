@@ -642,6 +642,22 @@ STORYTIME.months["2027-03"] = {
       "note": "Come to Family Storytime on Thursdays all ages welcome! Join us for stories, rhymes, songs, and fun. Make sure to stick around after the first story time of eac"
     },
     {
+      "lib": "santeeco",
+      "name": "Toddler Storytime",
+      "date": "2027-03-04",
+      "time": "10:30",
+      "dur": 60,
+      "ages": [
+        "toddler"
+      ],
+      "ageText": "Toddler Storytime",
+      "lang": [
+        "en"
+      ],
+      "eventId": "6b233d85710d555a954137e1",
+      "note": "Join us for stories, songs, playtime and fun in the library! Toddler storytime focuses on helping our littlest library visitors learn to love reading, become co"
+    },
+    {
       "lib": "solanabe",
       "name": "Baby Storytime",
       "date": "2027-03-04",
@@ -938,6 +954,22 @@ STORYTIME.months["2027-03"] = {
       ],
       "eventId": "6b0efe3f8ec47002c39f5c3a",
       "note": "Sing to Learn is a fun music and movement program for toddlers and preschoolers who love to wiggle and dance. Children explore the calendar, weather, counting, "
+    },
+    {
+      "lib": "santeeco",
+      "name": "Preschool Storytime",
+      "date": "2027-03-05",
+      "time": "10:30",
+      "dur": 60,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "ages 3-5",
+      "lang": [
+        "en"
+      ],
+      "eventId": "6b233dcdd26dea5bb511fa2d",
+      "note": "Join us for stories, songs, playtime and fun in the library! Preschool storytime focuses on building early reading skills, learning to follow directions, and en"
     },
     {
       "lib": "solanabe",
@@ -1266,6 +1298,24 @@ STORYTIME.months["2027-03"] = {
       ],
       "eventId": "6ae4fcdb96ec3a003ade257f",
       "note": "Play and build with LEGO® bricks! Free build - or take on the weekly building challenge! Recommended for ages 4+ Younger children may attend, but must be accomp"
+    },
+    {
+      "lib": "sanmarco",
+      "name": "Paws to Read",
+      "date": "2027-03-08",
+      "time": "16:00",
+      "dur": 60,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "…available at the Service Desk in the Kids & Family section starting at 3:30 pm on the day of t…",
+      "lang": [
+        "en"
+      ],
+      "eventId": "6b21be727e8dd0230b8ff277",
+      "note": "Paws to Read encourages children to practice their reading skills by reading aloud to certified therapy dogs. This partnership allows children to bolster their "
     },
     {
       "lib": "ranchos2",
@@ -1708,6 +1758,22 @@ STORYTIME.months["2027-03"] = {
       "note": "Come to Family Storytime on Thursdays all ages welcome! Join us for stories, rhymes, songs, and fun. Make sure to stick around after the first story time of eac"
     },
     {
+      "lib": "santeeco",
+      "name": "Toddler Storytime",
+      "date": "2027-03-11",
+      "time": "10:30",
+      "dur": 60,
+      "ages": [
+        "toddler"
+      ],
+      "ageText": "Toddler Storytime",
+      "lang": [
+        "en"
+      ],
+      "eventId": "6b233d85710d555a954137e2",
+      "note": "Join us for stories, songs, playtime and fun in the library! Toddler storytime focuses on helping our littlest library visitors learn to love reading, become co"
+    },
+    {
       "lib": "solanabe",
       "name": "Baby Storytime",
       "date": "2027-03-11",
@@ -1910,6 +1976,22 @@ STORYTIME.months["2027-03"] = {
       "note": "Sing to Learn is a fun music and movement program for toddlers and preschoolers who love to wiggle and dance. Children explore the calendar, weather, counting, "
     },
     {
+      "lib": "santeeco",
+      "name": "Preschool Storytime",
+      "date": "2027-03-12",
+      "time": "10:30",
+      "dur": 60,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "ages 3-5",
+      "lang": [
+        "en"
+      ],
+      "eventId": "6b233dcdd26dea5bb511fa2e",
+      "note": "Join us for stories, songs, playtime and fun in the library! Preschool storytime focuses on building early reading skills, learning to follow directions, and en"
+    },
+    {
       "lib": "solanabe",
       "name": "Dance Party",
       "date": "2027-03-12",
@@ -1978,6 +2060,22 @@ STORYTIME.months["2027-03"] = {
       "note": "Come and enjoy a variety of activity stations."
     },
     {
+      "lib": "4s",
+      "name": "Kid's Yoga",
+      "date": "2027-03-13",
+      "time": "11:00",
+      "dur": 45,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "Ages 4 - 12",
+      "lang": [
+        "en"
+      ],
+      "eventId": "6b22fe06a2cc91003a56f00d",
+      "note": "Kid's Yoga The 2nd Saturday of each month! With Certified Yoga Instructor Sheffali Budhiraja Ages 4 - 12 are welcome Please bring your own yoga mats"
+    },
+    {
       "lib": "fallbroo",
       "name": "Open Craft Time",
       "date": "2027-03-13",
@@ -1992,6 +2090,22 @@ STORYTIME.months["2027-03"] = {
       ],
       "eventId": "6a4e9beb2e2bf62f0071a468",
       "note": "Join us for an open craft time to make your own watercolor artwork! While supplies last. Sponsored by the Friends of the Fallbrook Library."
+    },
+    {
+      "lib": "sanmarco",
+      "name": "STEM Maker Space with Project NexTech",
+      "date": "2027-03-13",
+      "time": "13:00",
+      "dur": 90,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "Kids",
+      "lang": [
+        "en"
+      ],
+      "eventId": "6b21e80ad1d542002cce2a23",
+      "note": "Maker Space Workshops introduce basic engineering concepts through fun and simple challenges like popsicle stick bridges, spaghetti, and marshmallow towers, woo"
     },
     {
       "lib": "elcajonc",
@@ -2629,6 +2743,22 @@ STORYTIME.months["2027-03"] = {
       "note": "Come to Family Storytime on Thursdays all ages welcome! Join us for stories, rhymes, songs, and fun. Make sure to stick around after the first story time of eac"
     },
     {
+      "lib": "santeeco",
+      "name": "Toddler Storytime",
+      "date": "2027-03-18",
+      "time": "10:30",
+      "dur": 60,
+      "ages": [
+        "toddler"
+      ],
+      "ageText": "Toddler Storytime",
+      "lang": [
+        "en"
+      ],
+      "eventId": "6b233d85710d555a954137e3",
+      "note": "Join us for stories, songs, playtime and fun in the library! Toddler storytime focuses on helping our littlest library visitors learn to love reading, become co"
+    },
+    {
       "lib": "solanabe",
       "name": "Baby Storytime",
       "date": "2027-03-18",
@@ -2875,6 +3005,22 @@ STORYTIME.months["2027-03"] = {
       ],
       "eventId": "6b0efe3f8ec47002c39f5c3c",
       "note": "Sing to Learn is a fun music and movement program for toddlers and preschoolers who love to wiggle and dance. Children explore the calendar, weather, counting, "
+    },
+    {
+      "lib": "santeeco",
+      "name": "Preschool Storytime",
+      "date": "2027-03-19",
+      "time": "10:30",
+      "dur": 60,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "ages 3-5",
+      "lang": [
+        "en"
+      ],
+      "eventId": "6b233dcdd26dea5bb511fa2f",
+      "note": "Join us for stories, songs, playtime and fun in the library! Preschool storytime focuses on building early reading skills, learning to follow directions, and en"
     },
     {
       "lib": "solanabe",
@@ -3187,6 +3333,24 @@ STORYTIME.months["2027-03"] = {
       ],
       "eventId": "6ae4fcdb96ec3a003ade2581",
       "note": "Play and build with LEGO® bricks! Free build - or take on the weekly building challenge! Recommended for ages 4+ Younger children may attend, but must be accomp"
+    },
+    {
+      "lib": "sanmarco",
+      "name": "Paws to Read",
+      "date": "2027-03-22",
+      "time": "16:00",
+      "dur": 60,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "…available at the Service Desk in the Kids & Family section starting at 3:30 pm on the day of t…",
+      "lang": [
+        "en"
+      ],
+      "eventId": "6b21be727e8dd0230b8ff278",
+      "note": "Paws to Read encourages children to practice their reading skills by reading aloud to certified therapy dogs. This partnership allows children to bolster their "
     },
     {
       "lib": "ranchos2",
@@ -3648,6 +3812,22 @@ STORYTIME.months["2027-03"] = {
       "note": "Come to Family Storytime on Thursdays all ages welcome! Join us for stories, rhymes, songs, and fun. Make sure to stick around after the first story time of eac"
     },
     {
+      "lib": "santeeco",
+      "name": "Toddler Storytime",
+      "date": "2027-03-25",
+      "time": "10:30",
+      "dur": 60,
+      "ages": [
+        "toddler"
+      ],
+      "ageText": "Toddler Storytime",
+      "lang": [
+        "en"
+      ],
+      "eventId": "6b233d85710d555a954137e4",
+      "note": "Join us for stories, songs, playtime and fun in the library! Toddler storytime focuses on helping our littlest library visitors learn to love reading, become co"
+    },
+    {
       "lib": "solanabe",
       "name": "Baby Storytime",
       "date": "2027-03-25",
@@ -3829,6 +4009,22 @@ STORYTIME.months["2027-03"] = {
       ],
       "eventId": "6b0efe3f8ec47002c39f5c3d",
       "note": "Sing to Learn is a fun music and movement program for toddlers and preschoolers who love to wiggle and dance. Children explore the calendar, weather, counting, "
+    },
+    {
+      "lib": "santeeco",
+      "name": "Preschool Storytime",
+      "date": "2027-03-26",
+      "time": "10:30",
+      "dur": 60,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "ages 3-5",
+      "lang": [
+        "en"
+      ],
+      "eventId": "6b233dcdd26dea5bb511fa30",
+      "note": "Join us for stories, songs, playtime and fun in the library! Preschool storytime focuses on building early reading skills, learning to follow directions, and en"
     },
     {
       "lib": "solanabe",
