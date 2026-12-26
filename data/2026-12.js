@@ -3816,23 +3816,6 @@ STORYTIME.months["2026-12"] = {
       "note": "Please join us with your young ones for Preschool Storytime & Craft! Ms. Sandy will have fun stories, songs, and a special craft to share! This event takes plac"
     },
     {
-      "lib": "oakpark",
-      "name": "Story Time",
-      "date": "2026-12-10",
-      "time": "10:00",
-      "dur": 30,
-      "ages": [
-        "toddler",
-        "preschool"
-      ],
-      "ageText": "…c, and a fun craft! Designed especially for toddlers and preschoolers. No registration needed—j…",
-      "lang": [
-        "en"
-      ],
-      "eventId": "348128",
-      "note": "Come enjoy Story Time filled with stories, music, and a fun craft! Designed especially for toddlers and preschoolers. No registration needed—just drop in and jo"
-    },
-    {
       "lib": "otaymesa",
       "name": "Holiday Musical Puppet Adventure",
       "date": "2026-12-10",
@@ -10188,7 +10171,7 @@ STORYTIME.months["2026-12"] = {
       "name": "Special Preschool Storytime with \"Noon Year's Eve\" Craft",
       "date": "2026-12-31",
       "time": "10:30",
-      "dur": 60,
+      "dur": 90,
       "ages": [
         "toddler",
         "preschool"
