@@ -2070,6 +2070,22 @@ STORYTIME.months["2027-02"] = {
       "note": "Join us on Fridays at 11:00 am for stories and songs."
     },
     {
+      "lib": "cardiffb",
+      "name": "Valentine's Day Craft: Heart Wreath",
+      "date": "2027-02-12",
+      "time": "15:30",
+      "dur": 60,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "For ages 3-12",
+      "lang": [
+        "en"
+      ],
+      "eventId": "6b300394633c978f0f52269c",
+      "note": "Join us as we'll be crafting our own heart wreaths for Valentine's Day to keep or gift to a loved one! For ages 3-12; no sign-up is required, but please arrive "
+    },
+    {
       "lib": "descanso",
       "name": "Make & Take Craft",
       "date": "2027-02-13",

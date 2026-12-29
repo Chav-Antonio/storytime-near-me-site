@@ -1061,6 +1061,22 @@ STORYTIME.months["2027-03"] = {
       "note": "Join us in the Children's Area for a fun and family-friendly movie adventure!"
     },
     {
+      "lib": "cardiffb",
+      "name": "Spring Craft: Butterfly Suncatchers",
+      "date": "2027-03-05",
+      "time": "15:30",
+      "dur": 60,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "For ages 3-12",
+      "lang": [
+        "en"
+      ],
+      "eventId": "6b2fffc8bd32c88f1b5d2f63",
+      "note": "Learn about butterflies and create a beautiful suncatcher with us! For ages 3-12, no sign-up is required. Supplies will be limited, so please arrive on time. Th"
+    },
+    {
       "lib": "descanso",
       "name": "Make & Take Craft",
       "date": "2027-03-06",
@@ -4380,6 +4396,22 @@ STORYTIME.months["2027-03"] = {
       ],
       "eventId": "6b0eface815fe002b5c6000e",
       "note": "Join us in the Children's Area for a fun and family-friendly movie adventure!"
+    },
+    {
+      "lib": "cardiffb",
+      "name": "Spring Craft: March Madness!",
+      "date": "2027-03-26",
+      "time": "15:30",
+      "dur": 60,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "For ages 3-12",
+      "lang": [
+        "en"
+      ],
+      "eventId": "6b2ffc9aee7fa0750ba340b8",
+      "note": "Celebrate the excitement of March Madness with us as we'll craft our own fun mini-basketball game to take home! For ages 3-12; no sign-up is required. Supplies "
     },
     {
       "lib": "descanso",

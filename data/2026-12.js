@@ -9941,24 +9941,6 @@ STORYTIME.months["2026-12"] = {
       "note": "Grab a blanket and enjoy Story Time out in the park! Our story time events are filled with fun songs to sing and dance to; stories that are vivid and cater to E"
     },
     {
-      "lib": "lemongro",
-      "name": "Family Storytime",
-      "date": "2026-12-30",
-      "time": "10:30",
-      "dur": 45,
-      "ages": [
-        "baby",
-        "toddler",
-        "preschool"
-      ],
-      "ageText": "Family Storytime",
-      "lang": [
-        "en"
-      ],
-      "eventId": "6a89d900db86e4004d86c1e7",
-      "note": "Join us for stories, songs, crafts, and fun! Babies, toddlers, and preschoolers are all welcome."
-    },
-    {
       "lib": "missionv",
       "name": "Dance Pants",
       "date": "2026-12-30",
