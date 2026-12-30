@@ -189,6 +189,22 @@ STORYTIME.months["2027-01"] = {
       "note": "Join us for a series of animal programs presented by the San Dieguito River Valley Conservancy! For the month of December, get up close and personal with TBD! S"
     },
     {
+      "lib": "vistacou",
+      "name": "Paws and Tales: Read to a SD Humane Society Canine Ambassador",
+      "date": "2027-01-02",
+      "time": "11:00",
+      "dur": 60,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "Kids",
+      "lang": [
+        "en"
+      ],
+      "eventId": "6b344cb714462e9f8fa867dc",
+      "note": "Read aloud to a trained Canine Ambassador from the San Diego Humane Society. Program geared toward school aged children. Build confidence and practice reading w"
+    },
+    {
       "lib": "4s",
       "name": "BLOOMING SEEDS SoCal",
       "date": "2027-01-02",
@@ -552,6 +568,23 @@ STORYTIME.months["2027-01"] = {
       ],
       "eventId": "6b1c35f7d1d542002ccd1f64",
       "note": "Are you ready for a Preschool Dance Party?! Enjoy music, singing, and dancing to all kinds of family-friendly tunes. WEEKLY ON TUESDAYS starting 1:00 PM. Geared"
+    },
+    {
+      "lib": "springva",
+      "name": "Crafts for Kids/Manualidades para Niños",
+      "date": "2027-01-05",
+      "time": "13:15",
+      "dur": 45,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "Kids",
+      "lang": [
+        "en",
+        "es"
+      ],
+      "eventId": "6b342386c3c08a00336f8b84",
+      "note": "Come have fun at the library while making a cool craft. A different craft each time, while supplies last. Ven y divertirse en la biblioteca. Una manualidad nuev"
     },
     {
       "lib": "alliedga",
@@ -1104,7 +1137,7 @@ STORYTIME.months["2027-01"] = {
     },
     {
       "lib": "kensingt",
-      "name": "Story Time at the Park",
+      "name": "Story Time in the Park",
       "date": "2027-01-06",
       "time": "10:30",
       "dur": 60,
@@ -1696,7 +1729,7 @@ STORYTIME.months["2027-01"] = {
     },
     {
       "lib": "kensingt",
-      "name": "Story Time at the Park",
+      "name": "Story Time in the Park",
       "date": "2027-01-07",
       "time": "10:30",
       "dur": 60,
@@ -3191,6 +3224,23 @@ STORYTIME.months["2027-01"] = {
       "note": "A storytime introducing basic Baby Sign language, songs, and stories."
     },
     {
+      "lib": "springva",
+      "name": "Crafts for Kids/Manualidades para Niños",
+      "date": "2027-01-12",
+      "time": "13:15",
+      "dur": 45,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "Kids",
+      "lang": [
+        "en",
+        "es"
+      ],
+      "eventId": "6b342386c3c08a00336f8b85",
+      "note": "Come have fun at the library while making a cool craft. A different craft each time, while supplies last. Ven y divertirse en la biblioteca. Una manualidad nuev"
+    },
+    {
       "lib": "alliedga",
       "name": "Lego Club",
       "date": "2027-01-12",
@@ -3379,6 +3429,23 @@ STORYTIME.months["2027-01"] = {
       ],
       "eventId": "441448",
       "note": "Join us for pajama storytime featuring sign language basics to foster early literacy skills with Miss Jennifer from Signs at Play. Starting in August, Miss Jenn"
+    },
+    {
+      "lib": "springva",
+      "name": "Pajama Bilingual Storytime | Cuentos Bilingües en Pijamas",
+      "date": "2027-01-12",
+      "time": "18:00",
+      "dur": 30,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "Kids",
+      "lang": [
+        "en",
+        "es"
+      ],
+      "eventId": "6b343d83c3c08a00336f9652",
+      "note": "Join us to Shake your sillies out with music and dancing, followed by a cozy story time in Spanish & English. Everyone is invited to wear your pajamas and bring"
     },
     {
       "lib": "tierrasa",
@@ -3730,7 +3797,7 @@ STORYTIME.months["2027-01"] = {
     },
     {
       "lib": "kensingt",
-      "name": "Story Time at the Park",
+      "name": "Story Time in the Park",
       "date": "2027-01-13",
       "time": "10:30",
       "dur": 60,
@@ -4308,7 +4375,7 @@ STORYTIME.months["2027-01"] = {
     },
     {
       "lib": "kensingt",
-      "name": "Story Time at the Park",
+      "name": "Story Time in the Park",
       "date": "2027-01-14",
       "time": "10:30",
       "dur": 60,
@@ -5166,6 +5233,24 @@ STORYTIME.months["2027-01"] = {
       "note": "At this painting session, kids can paint their own seasonal suncatcher, and sip from one of their choices of juice boxes! Ages 3-12; please be sure that your ch"
     },
     {
+      "lib": "loganhei",
+      "name": "LEGO Club",
+      "date": "2027-01-15",
+      "time": "16:00",
+      "dur": 60,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "Every Friday. LEGO Club! All ages welcome. Free and open to the public. Come…",
+      "lang": [
+        "en"
+      ],
+      "eventId": "486390",
+      "note": "Every Friday. LEGO Club! All ages welcome. Free and open to the public. Come build and let your imagination run wild."
+    },
+    {
       "lib": "pointlom",
       "name": "Community Art Day @SDMA | Art Express Bus Trip",
       "date": "2027-01-16",
@@ -5303,7 +5388,7 @@ STORYTIME.months["2027-01"] = {
     },
     {
       "lib": "kensingt",
-      "name": "Story Time at the Park",
+      "name": "Story Time in the Park",
       "date": "2027-01-16",
       "time": "10:30",
       "dur": 60,
@@ -5701,6 +5786,23 @@ STORYTIME.months["2027-01"] = {
       ],
       "eventId": "6b148b726aa6bd003a32e4db",
       "note": "A lap sit storytime introducing board book stories, songs, and fingerplays. Geared toward pre-walkers."
+    },
+    {
+      "lib": "springva",
+      "name": "Crafts for Kids/Manualidades para Niños",
+      "date": "2027-01-19",
+      "time": "13:15",
+      "dur": 45,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "Kids",
+      "lang": [
+        "en",
+        "es"
+      ],
+      "eventId": "6b342386c3c08a00336f8b86",
+      "note": "Come have fun at the library while making a cool craft. A different craft each time, while supplies last. Ven y divertirse en la biblioteca. Una manualidad nuev"
     },
     {
       "lib": "alliedga",
@@ -6238,7 +6340,7 @@ STORYTIME.months["2027-01"] = {
     },
     {
       "lib": "kensingt",
-      "name": "Story Time at the Park",
+      "name": "Story Time in the Park",
       "date": "2027-01-20",
       "time": "10:30",
       "dur": 60,
@@ -7762,24 +7864,6 @@ STORYTIME.months["2027-01"] = {
       "note": "Start your weekend with a fun Storytime at the Central Library! We will read stories, sing songs, dance, and enjoy BUBBLES together. Parents and caregivers, thi"
     },
     {
-      "lib": "kensingt",
-      "name": "Story Time at the Park",
-      "date": "2027-01-23",
-      "time": "10:30",
-      "dur": 60,
-      "ages": [
-        "baby",
-        "toddler",
-        "preschool"
-      ],
-      "ageText": "",
-      "lang": [
-        "en"
-      ],
-      "eventId": "481416",
-      "note": "Grab a blanket and enjoy Story Time out in the park! Our story time events are filled with fun songs to sing and dance to; stories that are vivid and cater to E"
-    },
-    {
       "lib": "lindavis",
       "name": "Preschool Storytime with Mr. Luan (IN-PERSON)",
       "date": "2027-01-23",
@@ -8429,6 +8513,23 @@ STORYTIME.months["2027-01"] = {
       "note": "A lap sit storytime introducing board book stories, songs, and fingerplays. Geared toward pre-walkers."
     },
     {
+      "lib": "springva",
+      "name": "Crafts for Kids/Manualidades para Niños",
+      "date": "2027-01-26",
+      "time": "13:15",
+      "dur": 45,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "Kids",
+      "lang": [
+        "en",
+        "es"
+      ],
+      "eventId": "6b342386c3c08a00336f8b87",
+      "note": "Come have fun at the library while making a cool craft. A different craft each time, while supplies last. Ven y divertirse en la biblioteca. Una manualidad nuev"
+    },
+    {
       "lib": "alliedga",
       "name": "Lego Club",
       "date": "2027-01-26",
@@ -8581,6 +8682,24 @@ STORYTIME.months["2027-01"] = {
       "note": "Come join us for our LEGO BLOCK PARTY!! We'll have enough bricks to satisfy everyone's building needs. No prior experience required. This will be a family frien"
     },
     {
+      "lib": "crestcou",
+      "name": "Pajama Story Time with Miss Maleyka!",
+      "date": "2027-01-26",
+      "time": "17:30",
+      "dur": 30,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "ages 0-7",
+      "lang": [
+        "en"
+      ],
+      "eventId": "6b344cba821b6e002c15fb8b",
+      "note": "Have your kids put on their comfiest PJ's and grab their favorite stuffed animals then come over to the Crest library to enjoy a story time! Kids will listen to"
+    },
+    {
       "lib": "pointlom",
       "name": "Pajama Storytime",
       "date": "2027-01-26",
@@ -8633,6 +8752,23 @@ STORYTIME.months["2027-01"] = {
       ],
       "eventId": "424570",
       "note": "Learn the awesome secrets and tricks for making your own comics, and how to improve your drawing skills and storytelling, whether you like manga, superheroes or"
+    },
+    {
+      "lib": "springva",
+      "name": "Pajama Bilingual Storytime | Cuentos Bilingües en Pijamas",
+      "date": "2027-01-26",
+      "time": "18:00",
+      "dur": 30,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "Kids",
+      "lang": [
+        "en",
+        "es"
+      ],
+      "eventId": "6b343d83c3c08a00336f9653",
+      "note": "Join us to Shake your sillies out with music and dancing, followed by a cozy story time in Spanish & English. Everyone is invited to wear your pajamas and bring"
     },
     {
       "lib": "tierrasa",
@@ -9020,7 +9156,7 @@ STORYTIME.months["2027-01"] = {
     },
     {
       "lib": "kensingt",
-      "name": "Story Time at the Park",
+      "name": "Story Time in the Park",
       "date": "2027-01-27",
       "time": "10:30",
       "dur": 60,
@@ -9580,7 +9716,7 @@ STORYTIME.months["2027-01"] = {
     },
     {
       "lib": "kensingt",
-      "name": "Story Time at the Park",
+      "name": "Story Time in the Park",
       "date": "2027-01-28",
       "time": "10:30",
       "dur": 60,
@@ -10454,6 +10590,22 @@ STORYTIME.months["2027-01"] = {
       "note": "Join our Fallbrook Pokémon Trainers Club! Meet and battle with fellow Pokémon fans while you learn how to play and how to build your own deck. Enter opportunity"
     },
     {
+      "lib": "alliedga",
+      "name": "Saturday Drop-In Craft Time",
+      "date": "2027-01-30",
+      "time": "10:00",
+      "dur": 180,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "AI: Saturday drop-in craft",
+      "lang": [
+        "en"
+      ],
+      "eventId": "411856",
+      "note": "Visit the Allied Gardens/Benjamin Library on Saturday & create a terrific craft. All supplies provided!"
+    },
+    {
       "lib": "descanso",
       "name": "Make & Take Craft",
       "date": "2027-01-30",
@@ -10468,6 +10620,74 @@ STORYTIME.months["2027-01"] = {
       ],
       "eventId": "6b14505814ad16002cb8b374",
       "note": "Come in with the kids and enjoy a self guided craft that's available all day long. Each week features a different theme. We look forward to seeing you here."
+    },
+    {
+      "lib": "lindavis",
+      "name": "LEGO Time!",
+      "date": "2027-01-30",
+      "time": "10:00",
+      "dur": 60,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "AI: open Lego build",
+      "lang": [
+        "en"
+      ],
+      "eventId": "324308",
+      "note": "Build, build BUILD!!! Come join us for a fun filled activity on alternating Saturdays here at the Linda Vista Library. Kids can create something unique or build"
+    },
+    {
+      "lib": "missionh",
+      "name": "Dance Pants Bash!",
+      "date": "2027-01-30",
+      "time": "10:00",
+      "dur": 30,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "AI: dance party + storytime for littles",
+      "lang": [
+        "en"
+      ],
+      "eventId": "317388",
+      "note": "Bring the littles and come for a fun dance party and maybe a storytime! We will dance to fun songs, use egg shakers, and dance with bubbles!"
+    },
+    {
+      "lib": "central",
+      "name": "Saturday Stories at Central Library",
+      "date": "2027-01-30",
+      "time": "10:30",
+      "dur": 30,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "…y skills and make positive connections with family, friends, and our community. The first Satu…",
+      "lang": [
+        "en"
+      ],
+      "eventId": "480052",
+      "note": "Start your weekend with a fun Storytime at the Central Library! We will read stories, sing songs, dance, and enjoy BUBBLES together. Parents and caregivers, thi"
+    },
+    {
+      "lib": "mountain",
+      "name": "Lego and Rokenbok Club",
+      "date": "2027-01-30",
+      "time": "10:30",
+      "dur": 90,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "AI: Lego/Rokenbok club",
+      "lang": [
+        "en"
+      ],
+      "eventId": "448520",
+      "note": "Join us every Saturday from 10:30am-12pm for Lego and Rokenbok Club! Patrons will be able to build at their own pace. We will provide a lego square to build on "
     },
     {
       "lib": "pw",
@@ -10502,6 +10722,40 @@ STORYTIME.months["2027-01"] = {
       ],
       "eventId": "6aecda9896ec3a003adf98bc",
       "note": "Come and enjoy a variety of activity stations."
+    },
+    {
+      "lib": "northpar",
+      "name": "Signing Storytime",
+      "date": "2027-01-30",
+      "time": "11:00",
+      "dur": 60,
+      "ages": [
+        "baby",
+        "toddler",
+        "preschool"
+      ],
+      "ageText": "Enjoy some sign language fun for babies, toddlers, and preschoolers with Ms. Jennif…",
+      "lang": [
+        "en"
+      ],
+      "eventId": "450305",
+      "note": "Enjoy some sign language fun for babies, toddlers, and preschoolers with Ms. Jennifer from Signs at Play! Come learn some simple signs and songs at this fun wee"
+    },
+    {
+      "lib": "northcla",
+      "name": "LEGO Free Play",
+      "date": "2027-01-30",
+      "time": "13:00",
+      "dur": 120,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "ages 3+",
+      "lang": [
+        "en"
+      ],
+      "eventId": "464019",
+      "note": "LEGO Free Play: Imagine and build with LEGO! Keep your engineering and problem-solving skills sharp using the library's LEGO bricks. We provide the pieces. The "
     },
     {
       "lib": "elcajonc",

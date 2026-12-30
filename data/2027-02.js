@@ -238,6 +238,23 @@ STORYTIME.months["2027-02"] = {
       "note": "A lap sit storytime introducing board book stories, songs, and fingerplays. Geared toward pre-walkers."
     },
     {
+      "lib": "springva",
+      "name": "Crafts for Kids/Manualidades para Niños",
+      "date": "2027-02-02",
+      "time": "13:15",
+      "dur": 45,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "Kids",
+      "lang": [
+        "en",
+        "es"
+      ],
+      "eventId": "6b342386c3c08a00336f8b88",
+      "note": "Come have fun at the library while making a cool craft. A different craft each time, while supplies last. Ven y divertirse en la biblioteca. Una manualidad nuev"
+    },
+    {
       "lib": "ranchos2",
       "name": "STEAM Explorers",
       "date": "2027-02-02",
@@ -1111,6 +1128,22 @@ STORYTIME.months["2027-02"] = {
       "note": "Join us for a series of animal programs presented by the San Dieguito River Valley Conservancy! For the month of December, get up close and personal with TBD! S"
     },
     {
+      "lib": "vistacou",
+      "name": "Paws and Tales: Read to a SD Humane Society Canine Ambassador",
+      "date": "2027-02-06",
+      "time": "11:00",
+      "dur": 60,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "Kids",
+      "lang": [
+        "en"
+      ],
+      "eventId": "6b344cb714462e9f8fa867dd",
+      "note": "Read aloud to a trained Canine Ambassador from the San Diego Humane Society. Program geared toward school aged children. Build confidence and practice reading w"
+    },
+    {
       "lib": "4s",
       "name": "BLOOMING SEEDS SoCal",
       "date": "2027-02-06",
@@ -1409,6 +1442,23 @@ STORYTIME.months["2027-02"] = {
       "note": "A storytime introducing basic Baby Sign language, songs, and stories."
     },
     {
+      "lib": "springva",
+      "name": "Crafts for Kids/Manualidades para Niños",
+      "date": "2027-02-09",
+      "time": "13:15",
+      "dur": 45,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "Kids",
+      "lang": [
+        "en",
+        "es"
+      ],
+      "eventId": "6b342386c3c08a00336f8b89",
+      "note": "Come have fun at the library while making a cool craft. A different craft each time, while supplies last. Ven y divertirse en la biblioteca. Una manualidad nuev"
+    },
+    {
       "lib": "campomor",
       "name": "Storytime",
       "date": "2027-02-09",
@@ -1425,6 +1475,23 @@ STORYTIME.months["2027-02"] = {
       ],
       "eventId": "6b2c2c675730ef40f2992a5f",
       "note": "Come join us for stories, and fun!"
+    },
+    {
+      "lib": "springva",
+      "name": "Pajama Bilingual Storytime | Cuentos Bilingües en Pijamas",
+      "date": "2027-02-09",
+      "time": "18:00",
+      "dur": 30,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "Kids",
+      "lang": [
+        "en",
+        "es"
+      ],
+      "eventId": "6b343d83c3c08a00336f9654",
+      "note": "Join us to Shake your sillies out with music and dancing, followed by a cozy story time in Spanish & English. Everyone is invited to wear your pajamas and bring"
     },
     {
       "lib": "alpineco",
@@ -2311,6 +2378,23 @@ STORYTIME.months["2027-02"] = {
       ],
       "eventId": "6b148b726aa6bd003a32e4de",
       "note": "A lap sit storytime introducing board book stories, songs, and fingerplays. Geared toward pre-walkers."
+    },
+    {
+      "lib": "springva",
+      "name": "Crafts for Kids/Manualidades para Niños",
+      "date": "2027-02-16",
+      "time": "13:15",
+      "dur": 45,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "Kids",
+      "lang": [
+        "en",
+        "es"
+      ],
+      "eventId": "6b342386c3c08a00336f8b8a",
+      "note": "Come have fun at the library while making a cool craft. A different craft each time, while supplies last. Ven y divertirse en la biblioteca. Una manualidad nuev"
     },
     {
       "lib": "ranchos2",
@@ -3482,6 +3566,23 @@ STORYTIME.months["2027-02"] = {
       "note": "A lap sit storytime introducing board book stories, songs, and fingerplays. Geared toward pre-walkers."
     },
     {
+      "lib": "springva",
+      "name": "Crafts for Kids/Manualidades para Niños",
+      "date": "2027-02-23",
+      "time": "13:15",
+      "dur": 45,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "Kids",
+      "lang": [
+        "en",
+        "es"
+      ],
+      "eventId": "6b342386c3c08a00336f8b8b",
+      "note": "Come have fun at the library while making a cool craft. A different craft each time, while supplies last. Ven y divertirse en la biblioteca. Una manualidad nuev"
+    },
+    {
       "lib": "ranchos2",
       "name": "STEAM Explorers",
       "date": "2027-02-23",
@@ -3530,6 +3631,23 @@ STORYTIME.months["2027-02"] = {
       ],
       "eventId": "6a56bf6daa34e23600ef2c56",
       "note": "Do you love to work with your hands building super cool stuff while using your imagination? Come join us as we build with a variety of fun materials!"
+    },
+    {
+      "lib": "springva",
+      "name": "Pajama Bilingual Storytime | Cuentos Bilingües en Pijamas",
+      "date": "2027-02-23",
+      "time": "18:00",
+      "dur": 30,
+      "ages": [
+        "preschool"
+      ],
+      "ageText": "Kids",
+      "lang": [
+        "en",
+        "es"
+      ],
+      "eventId": "6b343d83c3c08a00336f9655",
+      "note": "Join us to Shake your sillies out with music and dancing, followed by a cozy story time in Spanish & English. Everyone is invited to wear your pajamas and bring"
     },
     {
       "lib": "alpineco",

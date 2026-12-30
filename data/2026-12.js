@@ -9733,23 +9733,6 @@ STORYTIME.months["2026-12"] = {
       "note": "The sessions are exactly the same. Ms. Joyce reads simple books; we sing songs, do bouncy rhymes, fingerplays, shake our shakers and have fun! Afterwards educat"
     },
     {
-      "lib": "cm",
-      "name": "Preschool Storytime",
-      "date": "2026-12-30",
-      "time": "10:00",
-      "dur": 30,
-      "ages": [
-        "toddler",
-        "preschool"
-      ],
-      "ageText": "ages 2-4",
-      "lang": [
-        "en"
-      ],
-      "eventId": "317598",
-      "note": "Join us for a fun and educational storytime featuring songs, nursery rhymes, and picture books. Remember, storytime (reading) is important for brain development"
-    },
-    {
       "lib": "colleger",
       "name": "Stay & Play Storytime",
       "date": "2026-12-30",
@@ -9783,57 +9766,6 @@ STORYTIME.months["2026-12"] = {
       ],
       "eventId": "403884",
       "note": "Join us in this dancing storytime that geared towards toddlers and their parents. Enjoy new and classic stories of all kinds and get ready to get all those wigg"
-    },
-    {
-      "lib": "missionh",
-      "name": "Preschool Storytime",
-      "date": "2026-12-30",
-      "time": "10:00",
-      "dur": 45,
-      "ages": [
-        "toddler",
-        "preschool"
-      ],
-      "ageText": "for ages 2-5",
-      "lang": [
-        "en"
-      ],
-      "eventId": "317095",
-      "note": "Dance, sing, laugh, and enjoy engaging stories with Carrie The Librarian! This program is recommended for ages 2-5 but all ages are welcome at this fun weekly p"
-    },
-    {
-      "lib": "nu",
-      "name": "Storytime Stomp",
-      "date": "2026-12-30",
-      "time": "10:00",
-      "dur": 30,
-      "ages": [
-        "baby",
-        "toddler",
-        "preschool"
-      ],
-      "ageText": "…ractive program is designed for children of all ages to explore the joy of movement, music, and…",
-      "lang": [
-        "en"
-      ],
-      "eventId": "341084",
-      "note": "This lively and interactive program is designed for children of all ages to explore the joy of movement, music, and creative expression. Join the fun and enjoy "
-    },
-    {
-      "lib": "pacificb",
-      "name": "Toddler Time New Year's Dance Party!",
-      "date": "2026-12-30",
-      "time": "10:00",
-      "dur": 30,
-      "ages": [
-        "toddler"
-      ],
-      "ageText": "Toddler Time New Year's Dance Party!",
-      "lang": [
-        "en"
-      ],
-      "eventId": "327109",
-      "note": "Join us for an early New Year's Celebration for the little ones. We will make Pom Pom Poppers and have a count down to celebrate."
     },
     {
       "lib": "cardiffb",
